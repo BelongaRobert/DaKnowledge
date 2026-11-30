@@ -297,13 +297,16 @@ Seventeenth ecumenical council. Attempted reunion with the Eastern Churches; def
   Vatican listing of Eugene IV bulls and decrees from the Florentine sessions.
 
 - **[*Laetentur caeli* (6 July 1439) — Union with the Greeks](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-laetentur-caeli-6-iulii-1439.html)**  
-  Filioque, Eucharistic species, purgatory/particular judgment, Roman primacy. ([Italian](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-laetentur-caeli-6-iulii-1439.html))
+  Filioque, Eucharistic species, purgatory/particular judgment, Roman primacy. ([Italian](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-laetentur-caeli-6-iulii-1439.html) · [Latin PDF](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-laetentur-caeli-6-iulii-1439.pdf))  
+  **Study English (unofficial):** [DaKnowledge rendering](sources/laetentur-caeli.md). Not a professional or Holy See translation; Latin on vatican.va remains authoritative.
 
 - **[*Exultate Deo* (22 November 1439) — Union with the Armenians](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-exultate-deo-22-nov-1439.html)**  
-  Decree for the Armenians (sacraments and profession of faith). ([Italian](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-exultate-deo-22-nov-1439.html))
+  Decree for the Armenians (sacraments and profession of faith). ([Italian](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-exultate-deo-22-nov-1439.html) · [Latin PDF](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-exultate-deo-22-nov-1439.pdf))  
+  **Study English (unofficial):** [DaKnowledge rendering](sources/exultate-deo.md). Not a professional or Holy See translation; Latin on vatican.va remains authoritative.
 
 - **[*Moyses vir* (4 September 1439) — Against the Basel remnant](https://www.vatican.va/content/eugenius-iv/la/documents/decretum-moyses-vir-4-sept-1439.html)**  
-  Florentine decree against the schismatic Basel assembly. ([Italian](https://www.vatican.va/content/eugenius-iv/it/documents/decretum-moyses-vir-4-sept-1439.html))
+  Florentine decree against the schismatic Basel assembly. ([Italian](https://www.vatican.va/content/eugenius-iv/it/documents/decretum-moyses-vir-4-sept-1439.html) · [Latin PDF](https://www.vatican.va/content/eugenius-iv/la/documents/decretum-moyses-vir-4-sept-1439.pdf))  
+  **Study English (unofficial):** [DaKnowledge rendering](sources/moyses-vir.md). Not a professional or Holy See translation; Latin on vatican.va remains authoritative.
 
 - **[*Cantate Domino* (4 February 1442) — Union with the Copts and Ethiopians](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-cantate-domino-4-febr-1442.html)**  
   Profession of faith including the classic *extra Ecclesiam* paragraph. ([Italian](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-cantate-domino-4-febr-1442.html) · [Latin PDF](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-cantate-domino-4-febr-1442.pdf))  

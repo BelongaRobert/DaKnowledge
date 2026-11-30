@@ -297,13 +297,16 @@ Decimoséptimo concilio ecuménico. Intentó la reunificación con las Iglesias 
   Listado vaticano de bulas y decretos de las sesiones florentinas.
 
 - **[*Laetentur caeli* (6 de julio de 1439) — Unión con los griegos](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-laetentur-caeli-6-iulii-1439.html)**  
-  Filioque, especies eucarísticas, purgatorio/juicio particular, primado romano. ([Italiano](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-laetentur-caeli-6-iulii-1439.html))
+  Filioque, especies eucarísticas, purgatorio/juicio particular, primado romano. ([Italiano](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-laetentur-caeli-6-iulii-1439.html) · [PDF latino](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-laetentur-caeli-6-iulii-1439.pdf))  
+  **Inglés de estudio (no oficial):** [versión DaKnowledge](sources/laetentur-caeli.md). No es una traducción profesional ni de la Santa Sede; el latín en vatican.va sigue siendo normativo.
 
 - **[*Exultate Deo* (22 de noviembre de 1439) — Unión con los armenios](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-exultate-deo-22-nov-1439.html)**  
-  Decreto para los armenios (sacramentos y profesión de fe). ([Italiano](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-exultate-deo-22-nov-1439.html))
+  Decreto para los armenios (sacramentos y profesión de fe). ([Italiano](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-exultate-deo-22-nov-1439.html) · [PDF latino](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-exultate-deo-22-nov-1439.pdf))  
+  **Inglés de estudio (no oficial):** [versión DaKnowledge](sources/exultate-deo.md). No es una traducción profesional ni de la Santa Sede; el latín en vatican.va sigue siendo normativo.
 
 - **[*Moyses vir* (4 de septiembre de 1439) — Contra el remanente de Basilea](https://www.vatican.va/content/eugenius-iv/la/documents/decretum-moyses-vir-4-sept-1439.html)**  
-  Decreto florentino contra la asamblea cismática de Basilea. ([Italiano](https://www.vatican.va/content/eugenius-iv/it/documents/decretum-moyses-vir-4-sept-1439.html))
+  Decreto florentino contra la asamblea cismática de Basilea. ([Italiano](https://www.vatican.va/content/eugenius-iv/it/documents/decretum-moyses-vir-4-sept-1439.html) · [PDF latino](https://www.vatican.va/content/eugenius-iv/la/documents/decretum-moyses-vir-4-sept-1439.pdf))  
+  **Inglés de estudio (no oficial):** [versión DaKnowledge](sources/moyses-vir.md). No es una traducción profesional ni de la Santa Sede; el latín en vatican.va sigue siendo normativo.
 
 - **[*Cantate Domino* (4 de febrero de 1442) — Unión con coptos y etíopes](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-cantate-domino-4-febr-1442.html)**  
   Profesión de fe con el párrafo clásico *extra Ecclesiam*. ([Italiano](https://www.vatican.va/content/eugenius-iv/it/documents/bulla-cantate-domino-4-febr-1442.html) · [PDF latino](https://www.vatican.va/content/eugenius-iv/la/documents/bulla-cantate-domino-4-febr-1442.pdf))  

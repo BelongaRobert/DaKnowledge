@@ -118,4 +118,4 @@ Given on the 4th day of February 1441, in the tenth year of the pontificate.
 
 ---
 
-*See also: [Sources & Bibliography](../sources/) · [Councils and errors](../study/councils/)*
+*See also: [Sources & Bibliography](../sources/) · [Councils and errors](../study/councils/) · [*Laetentur caeli*](laetentur-caeli/) · [*Exultate Deo*](exultate-deo/) · [*Moyses vir*](moyses-vir/)*
