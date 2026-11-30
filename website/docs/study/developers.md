@@ -7,6 +7,8 @@ tags:
   - x402
 ---
 
+<!-- Unpublished: excluded from MkDocs build (website/mkdocs.yml exclude_docs). Keep in repo for operators only. -->
+
 # Machine access (x402)
 
 This website is free. Search, study paths, and every doctrine page stay ungated.

@@ -267,7 +267,7 @@ export function buildWellKnownCatalog(opts) {
       catalog: absUrl(publicBaseUrl, '/.well-known/x402.json'),
       openapi: absUrl(publicBaseUrl, '/openapi.json'),
       index: absUrl(publicBaseUrl, '/'),
-      humanDocs: `${SITE_URL}study/developers/`,
+      humanDocs: `${SITE_URL}study/agents-reference/`,
       llmsTxt: `${SITE_URL}llms.txt`,
       bazaarSearch:
         'https://api.cdp.coinbase.com/platform/v2/x402/discovery/search?query=DaKnowledge',
@@ -390,7 +390,7 @@ export function buildOpenApiSpec(opts) {
     paths,
     externalDocs: {
       description: 'Human-readable developer guide',
-      url: `${SITE_URL}study/developers/`,
+      url: `${SITE_URL}study/agents-reference/`,
     },
   };
 }
@@ -437,7 +437,7 @@ export function buildAgentCard(opts) {
       url: SITE_URL,
     },
     version: '1.0.0',
-    documentationUrl: `${SITE_URL}study/developers/`,
+    documentationUrl: `${SITE_URL}study/agents-reference/`,
     iconUrl: `${SITE_URL}assets/images/crucifix.svg`,
     capabilities: {
       streaming: false,
@@ -505,7 +505,7 @@ export function buildDiscoveryIndex(opts) {
         'https://api.cdp.coinbase.com/platform/v2/x402/discovery/search?query=DaKnowledge',
       x402List: 'https://x402-list.com/services?q=DaKnowledge',
     },
-    humanDocs: `${SITE_URL}study/developers/`,
+    humanDocs: `${SITE_URL}study/agents-reference/`,
     discovery: {
       local: 'GET / (this document)',
       wellKnown: 'GET /.well-known/x402.json (agent catalog — crawl without paying)',

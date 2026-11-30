@@ -60,5 +60,5 @@ DaKnowledge is a **curated index with citations**, not a replacement for the Mag
 
 ## More
 
-- [Machine access (x402)](developers/) — payment and setup
 - [llms-full.txt](https://belongarobert.github.io/DaKnowledge/llms-full.txt) — machine-readable full reference
+- API base: https://daknowledge-x402.onrender.com

@@ -10,7 +10,8 @@
 | https://daknowledge-x402.onrender.com/.well-known/agent.json | Agent card (skills + prices) |
 | https://daknowledge-x402.onrender.com/openapi.json | OpenAPI 3.1 |
 | https://belongarobert.github.io/DaKnowledge/llms.txt | Site-level agent index |
-| https://belongarobert.github.io/DaKnowledge/study/developers/ | Human docs |
+| https://belongarobert.github.io/DaKnowledge/study/agents-reference/ | Public agent reference |
+| `api/README.md` (repo only) | Operator / payment setup docs |
 
 Free preview (no wallet): add `?demo=1` to any `/v1` route, e.g.  
 `https://daknowledge-x402.onrender.com/v1/ask?q=trinity&demo=1`

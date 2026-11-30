@@ -66,7 +66,6 @@ trinity, christology, pneumatology, soteriology, ecclesiology, mariology, sacram
 
 ## Human documentation
 
-- https://belongarobert.github.io/DaKnowledge/study/developers/
 - https://belongarobert.github.io/DaKnowledge/study/agents-reference/
 - https://github.com/BelongaRobert/DaKnowledge (api/README.md, api/MARKETING.md)
 
