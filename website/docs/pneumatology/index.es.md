@@ -81,9 +81,9 @@ En Pentecostés (Hechos 2), el Espíritu es derramado sobre todos los creyentes.
 
 | Tema | Descripción |
 |------|-------------|
-| [Persona del Espíritu](person-of-the-spirit/) | El Espíritu como persona divina: intelecto, voluntad y amor |
-| [Obra del Espíritu](work-of-the-spirit/) | Santificación, inspiración, iluminación y capacitamiento |
-| [Dones espirituales](spiritual-gifts/) | Los dones y frutos dados para la edificación de la Iglesia |
+| [Persona del Espíritu](person-of-the-spirit.md) | El Espíritu como persona divina: intelecto, voluntad y amor |
+| [Obra del Espíritu](work-of-the-spirit.md) | Santificación, inspiración, iluminación y capacitamiento |
+| [Dones espirituales](spiritual-gifts.md) | Los dones y frutos dados para la edificación de la Iglesia |
 
 ---
 
@@ -107,6 +107,6 @@ El Espíritu no es meramente un tema teológico, sino la **presencia divina** en
 
 ---
 
-*Véase también: [La Trinidad](../trinity/the-holy-spirit/) | [Cristología](../christology/) | [Soteriología](../soteriology/)*
+*Véase también: [La Trinidad](../trinity/the-holy-spirit.md) | [Cristología](../christology/index.md) | [Soteriología](../soteriology/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

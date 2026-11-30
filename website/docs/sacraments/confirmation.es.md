@@ -122,6 +122,6 @@ Juntos, el Bautismo y la Confirmación forman los **sacramentos de la iniciació
 
 ---
 
-*Véase también: [Bautismo](baptism/) | [Eucaristía](eucharist/) | [Visión general de los sacramentos](index/)*
+*Véase también: [Bautismo](baptism.md) | [Eucaristía](eucharist.md) | [Visión general de los sacramentos](index.md)*
 
 --8<-- "includes/study-prompts.es.md"

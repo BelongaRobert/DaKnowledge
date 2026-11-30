@@ -122,6 +122,6 @@ El magisterio es servidor de la Palabra, no su dueño. Custodia el tesoro, expli
 
 ---
 
-*Véase también: [Inspiración bíblica](inspiration/) | [Canon bíblico](canon/) | [La Santísima Trinidad](../trinity/)*
+*Véase también: [Inspiración bíblica](inspiration.md) | [Canon bíblico](canon.md) | [La Santísima Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

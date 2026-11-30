@@ -67,6 +67,6 @@ La última palabra no es el destino de almas aisladas. Es una creación renovada
 
 ---
 
-*Véase también: [Muerte y juicio](death-and-judgment/) | [Asunción](../mariology/assumption/) | [La Eucaristía](../sacraments/eucharist/)*
+*Véase también: [Muerte y juicio](death-and-judgment.md) | [Asunción](../mariology/assumption.md) | [La Eucaristía](../sacraments/eucharist.md)*
 
 --8<-- "includes/study-prompts.es.md"

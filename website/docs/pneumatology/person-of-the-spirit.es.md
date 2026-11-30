@@ -119,6 +119,6 @@ La Iglesia católica reconoce también que la formulación oriental, «procede d
 
 ---
 
-*Véase también: [Obra del Espíritu](work-of-the-spirit/) | [Dones espirituales](spiritual-gifts/) | [La Trinidad](../trinity/the-holy-spirit/)*
+*Véase también: [Obra del Espíritu](work-of-the-spirit.md) | [Dones espirituales](spiritual-gifts.md) | [La Trinidad](../trinity/the-holy-spirit.md)*
 
 --8<-- "includes/study-prompts.es.md"

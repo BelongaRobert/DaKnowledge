@@ -156,6 +156,6 @@ Estos frutos crecen no solo por el esfuerzo humano, sino por la cooperación con
 
 ---
 
-*Véase también: [Dones espirituales](spiritual-gifts/) | [Persona del Espíritu](person-of-the-spirit/) | [La Trinidad](../trinity/the-holy-spirit/)*
+*Véase también: [Dones espirituales](spiritual-gifts.md) | [Persona del Espíritu](person-of-the-spirit.md) | [La Trinidad](../trinity/the-holy-spirit.md)*
 
 --8<-- "includes/study-prompts.es.md"

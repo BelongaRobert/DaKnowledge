@@ -47,10 +47,10 @@ La Encarnación no era necesaria —Dios podría habernos redimido de innumerabl
 
 | Doctrina | Significado | Herejía que refuta |
 |----------|-------------|--------------------|
-| [Unión hipostática](hypostatic-union/) | Una persona divina con dos naturalezas | Nestorianismo (dos personas) y eutiquianismo (una naturaleza) |
-| [Dos naturalezas](two-natures/) | Plenamente divina y plenamente humana, sin mezcla ni división | Monofisismo y apolinarismo |
-| [Persona de Cristo](person-of-christ/) | El Hijo de Dios, segunda persona de la Trinidad | Arrianismo (Hijo creado) y adopcionismo (mero hombre) |
-| [Obra de Cristo](work-of-christ/) | Revelación, redención, reconciliación, glorificación | Pelagianismo (no se necesita la gracia) |
+| [Unión hipostática](hypostatic-union.md) | Una persona divina con dos naturalezas | Nestorianismo (dos personas) y eutiquianismo (una naturaleza) |
+| [Dos naturalezas](two-natures.md) | Plenamente divina y plenamente humana, sin mezcla ni división | Monofisismo y apolinarismo |
+| [Persona de Cristo](person-of-christ.md) | El Hijo de Dios, segunda persona de la Trinidad | Arrianismo (Hijo creado) y adopcionismo (mero hombre) |
+| [Obra de Cristo](work-of-christ.md) | Revelación, redención, reconciliación, glorificación | Pelagianismo (no se necesita la gracia) |
 
 ---
 
@@ -111,6 +111,6 @@ La cristología no es mera especulación sobre una figura histórica. Es la cont
 
 ---
 
-*Véase también: [La Santísima Trinidad](../trinity/) | [Soteriología](../soteriology/) | [La obra de Cristo](work-of-christ/)*
+*Véase también: [La Santísima Trinidad](../trinity/index.md) | [Soteriología](../soteriology/index.md) | [La obra de Cristo](work-of-christ.md)*
 
 --8<-- "includes/study-prompts.es.md"

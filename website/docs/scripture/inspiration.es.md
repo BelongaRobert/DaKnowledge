@@ -99,6 +99,6 @@ La Biblia no es meramente un artefacto histórico. Es la **Palabra viva de Dios*
 
 ---
 
-*Véase también: [Canon bíblico](canon/) | [Interpretación bíblica](interpretation/) | [La Santísima Trinidad](../trinity/)*
+*Véase también: [Canon bíblico](canon.md) | [Interpretación bíblica](interpretation.md) | [La Santísima Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

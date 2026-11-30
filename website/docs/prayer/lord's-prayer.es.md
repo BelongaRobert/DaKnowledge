@@ -78,4 +78,4 @@ Esta antigua fórmula de alabanza aparece en la Didaché (c. 100 d. C.) y se usa
 
 ---
 
-**[← Volver a Oración](../index/)**
+**[← Volver a Oración](../index.md)**

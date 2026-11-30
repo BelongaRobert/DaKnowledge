@@ -124,6 +124,6 @@ No sabemos con certeza absoluta quién es elegido y quién no: solo Dios ve el c
 
 ---
 
-*Véase también: [Justificación](justification/) | [Santificación](sanctification/) | [La Trinidad](../trinity/)*
+*Véase también: [Justificación](justification.md) | [Santificación](sanctification.md) | [La Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

@@ -88,4 +88,4 @@ El **Credo niceno** (325 d. C., revisado en 381 d. C.) es más largo y detallado
 
 ---
 
-**[← Volver a Oración](../index/)**
+**[← Volver a Oración](../index.md)**

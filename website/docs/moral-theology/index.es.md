@@ -39,14 +39,14 @@ La enseñanza moral católica mantiene unidos:
 
 | Tema | Descripción |
 |------|-------------|
-| [Ley y conciencia](law-and-conscience/) | Ley eterna, ley natural, ley revelada y el juicio de la conciencia |
-| [Virtud y pecado](virtue-and-sin/) | Virtudes teologales y cardinales; pecado mortal y venial |
+| [Ley y conciencia](law-and-conscience.md) | Ley eterna, ley natural, ley revelada y el juicio de la conciencia |
+| [Virtud y pecado](virtue-and-sin.md) | Virtudes teologales y cardinales; pecado mortal y venial |
 
 ---
 
 ## Gracia y obras
 
-La vida moral no gana el comienzo de la justificación. Es el fruto de la gracia ya dada. La fe sin obras está muerta (Santiago 2:26). Las obras sin gracia no son el Evangelio. Véase [Justificación](../soteriology/justification/) y [Santificación](../soteriology/sanctification/).
+La vida moral no gana el comienzo de la justificación. Es el fruto de la gracia ya dada. La fe sin obras está muerta (Santiago 2:26). Las obras sin gracia no son el Evangelio. Véase [Justificación](../soteriology/justification.md) y [Santificación](../soteriology/sanctification.md).
 
 > *"Somos hechura suya, creados en Cristo Jesús para buenas obras, las cuales Dios preparó de antemano para que anduviésemos en ellas."*  
 > — Efesios 2:10
@@ -58,6 +58,6 @@ La vida moral no gana el comienzo de la justificación. Es el fruto de la gracia
 
 ---
 
-*Véase también: [Soteriología](../soteriology/) | [Los sacramentos](../sacraments/) | [Oración personal](../prayer/personal-prayer/)*
+*Véase también: [Soteriología](../soteriology/index.md) | [Los sacramentos](../sacraments/index.md) | [Oración personal](../prayer/personal-prayer.md)*
 
 --8<-- "includes/study-prompts.es.md"

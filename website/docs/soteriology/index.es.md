@@ -62,10 +62,10 @@ Sin embargo, la salvación no es meramente una declaración jurídica. Es una **
 
 | Doctrina | Significado |
 |----------|-------------|
-| [Justificación](justification/) | Ser hechos justos ante Dios: el comienzo de la salvación |
-| [Santificación](sanctification/) | Ser hechos santos: la obra continua de la gracia en el alma |
-| [Expiación](atonement/) | El sacrificio de Cristo como satisfacción por el pecado |
-| [Elección](election/) | El amor predestinante de Dios, elegidos en Cristo antes de la creación |
+| [Justificación](justification.md) | Ser hechos justos ante Dios: el comienzo de la salvación |
+| [Santificación](sanctification.md) | Ser hechos santos: la obra continua de la gracia en el alma |
+| [Expiación](atonement.md) | El sacrificio de Cristo como satisfacción por el pecado |
+| [Elección](election.md) | El amor predestinante de Dios, elegidos en Cristo antes de la creación |
 
 ---
 
@@ -102,6 +102,6 @@ Las obras hechas en gracia son ellas mismas meritorias: no por nuestro propio po
 
 ---
 
-*Véase también: [Cristología](../christology/) | [La Trinidad](../trinity/) | [Pneumatología](../pneumatology/)*
+*Véase también: [Cristología](../christology/index.md) | [La Trinidad](../trinity/index.md) | [Pneumatología](../pneumatology/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

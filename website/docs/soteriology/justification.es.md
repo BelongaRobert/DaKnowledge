@@ -111,6 +111,6 @@ Sin embargo, la persona justificada también puede **perder la gracia** por el p
 
 ---
 
-*Véase también: [Santificación](sanctification/) | [Expiación](atonement/) | [Elección](election/)*
+*Véase también: [Santificación](sanctification.md) | [Expiación](atonement.md) | [Elección](election.md)*
 
 --8<-- "includes/study-prompts.es.md"

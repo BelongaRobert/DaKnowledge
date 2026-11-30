@@ -53,9 +53,9 @@ La Iglesia es **apostólica**: edificada sobre el fundamento de los apóstoles (
 
 | Tema | Descripción |
 |------|-------------|
-| [Naturaleza de la Iglesia](nature-of-the-church/) | La Iglesia como Cuerpo de Cristo, templo del Espíritu y pueblo de Dios |
-| [Gobierno de la Iglesia](church-government/) | Jerarquía, papado, obispos, sacerdotes y diáconos |
-| [Sacramentos](../sacraments/) | Los siete sacramentos como canales de la gracia |
+| [Naturaleza de la Iglesia](nature-of-the-church.md) | La Iglesia como Cuerpo de Cristo, templo del Espíritu y pueblo de Dios |
+| [Gobierno de la Iglesia](church-government.md) | Jerarquía, papado, obispos, sacerdotes y diáconos |
+| [Sacramentos](../sacraments/index.md) | Los siete sacramentos como canales de la gracia |
 
 ---
 
@@ -72,6 +72,6 @@ La Iglesia es el **medio ordinario de salvación** establecido por Cristo. Esto 
 
 ---
 
-*Véase también: [Sacramentos](../sacraments/) | [La Trinidad](../trinity/) | [Cristología](../christology/)*
+*Véase también: [Sacramentos](../sacraments/index.md) | [La Trinidad](../trinity/index.md) | [Cristología](../christology/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

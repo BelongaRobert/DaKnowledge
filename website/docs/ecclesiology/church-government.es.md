@@ -126,6 +126,6 @@ La jerarquía de la Iglesia no es una imposición sobre el Evangelio, sino parte
 
 ---
 
-*Véase también: [Naturaleza de la Iglesia](nature-of-the-church/) | [Sacramentos](../sacraments/) | [La Trinidad](../trinity/)*
+*Véase también: [Naturaleza de la Iglesia](nature-of-the-church.md) | [Sacramentos](../sacraments/index.md) | [La Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

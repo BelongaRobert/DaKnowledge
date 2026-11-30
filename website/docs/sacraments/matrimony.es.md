@@ -115,6 +115,6 @@ El matrimonio no es meramente un arreglo humano, sino una **llamada divina**. Lo
 
 ---
 
-*Véase también: [Visión general de los sacramentos](index/) | [Orden sagrado](holy-orders/) | [Eclesiología: Naturaleza de la Iglesia](../ecclesiology/nature-of-the-church/)*
+*Véase también: [Visión general de los sacramentos](index.md) | [Orden sagrado](holy-orders.md) | [Eclesiología: Naturaleza de la Iglesia](../ecclesiology/nature-of-the-church.md)*
 
 --8<-- "includes/study-prompts.es.md"

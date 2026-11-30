@@ -27,7 +27,7 @@ La Iglesia no define si María murió. Define el fin: María no es un alma que e
 
 Cristo es las primicias (1 Corintios 15:20). María es la primera de la Iglesia en compartir Su vida resucitada en la plena integridad de la persona humana. La Asunción no es María escapando del Evangelio. Es el Evangelio que llega temprano en la mujer que dijo sí.
 
-Por eso el dogma pertenece junto a la [Escatología](../eschatology/). Lo que ella es, la Iglesia espera ser: cuerpo y alma, con Dios.
+Por eso el dogma pertenece junto a la [Escatología](../eschatology/index.md). Lo que ella es, la Iglesia espera ser: cuerpo y alma, con Dios.
 
 > *"Cuando aparezca Cristo, vida nuestra, entonces también ustedes aparecerán con él en gloria."*  
 > — Colosenses 3:4
@@ -53,6 +53,6 @@ Coronada en el cielo, permanece criatura. La realeza, en el lenguaje de la Igles
 
 ---
 
-*Véase también: [Inmaculada Concepción](immaculate-conception/) | [Novísimos](../eschatology/last-things/) | [Obra de Cristo](../christology/work-of-christ/)*
+*Véase también: [Inmaculada Concepción](immaculate-conception.md) | [Novísimos](../eschatology/last-things.md) | [Obra de Cristo](../christology/work-of-christ.md)*
 
 --8<-- "includes/study-prompts.es.md"

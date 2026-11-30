@@ -39,13 +39,13 @@ La gracia es **preventiva**, no merecida. María es redimida de modo más perfec
 
 Un Cristo que asume la carne de una naturaleza aún bajo el reinado del pecado no es impensable para Dios. La Inmaculada Concepción no es una necesidad impuesta a Dios. Es una conveniencia que a la Iglesia se le ha dado ver: el Arca es preparada para el Verbo.
 
-También custodia la verdad del [pecado original](../soteriology/). Si María es preservada, entonces el pecado original es real hasta el punto de necesitar preservación.
+También custodia la verdad del [pecado original](../soteriology/index.md). Si María es preservada, entonces el pecado original es real hasta el punto de necesitar preservación.
 
 ---
 
 ## El dogma y la vida cristiana
 
-Esta enseñanza no es un privilegio remoto. Muestra lo que la gracia puede hacer. La santidad es posible porque Dios actúa primero. El [Ave María](../prayer/hail-mary/) mantiene el dogma en la boca de los pobres: «llena de gracia».
+Esta enseñanza no es un privilegio remoto. Muestra lo que la gracia puede hacer. La santidad es posible porque Dios actúa primero. El [Ave María](../prayer/hail-mary.md) mantiene el dogma en la boca de los pobres: «llena de gracia».
 
 ---
 
@@ -54,6 +54,6 @@ Esta enseñanza no es un privilegio remoto. Muestra lo que la gracia puede hacer
 
 ---
 
-*Véase también: [Asunción](assumption/) | [Madre de Dios](theotokos/) | [Elección](../soteriology/election/)*
+*Véase también: [Asunción](assumption.md) | [Madre de Dios](theotokos.md) | [Elección](../soteriology/election.md)*
 
 --8<-- "includes/study-prompts.es.md"

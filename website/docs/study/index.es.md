@@ -18,9 +18,9 @@ Usa este sitio como herramienta, no como un montón. Todo sigue en la barra late
 
 | Si eres | Abre |
 |---------|------|
-| Nuevo, inquiriente o en el RICA | [Itinerario del inquiriente](tracks/#inquirer) |
-| En un grupo parroquial | [Itinerario parroquial](tracks/#parish) |
-| Listo para profundizar | [Itinerario más profundo](tracks/#deeper) |
+| Nuevo, inquiriente o en el RICA | [Itinerario del inquiriente](tracks.md#inquirer) |
+| En un grupo parroquial | [Itinerario parroquial](tracks.md#parish) |
+| Listo para profundizar | [Itinerario más profundo](tracks.md#deeper) |
 
 Cada itinerario es una lista breve de páginas que ya tienes. Nada extra que comprar o instalar.
 
@@ -29,11 +29,11 @@ Cada itinerario es una lista breve de páginas que ya tienes. Nada extra que com
 ## Encuentra algo rápido
 
 - Búsqueda (encabezado)
-- [Encontrar una página](find/): números del Catecismo y cómo funcionan los índices
-- [Índice de Escritura](../scripture/citation-index/): versículos → páginas
-- [Glosario](glossary/): definiciones breves
-- [Concilios y errores](councils/): la historia en orden
-- [Fuentes](../sources/): bibliografía completa
+- [Encontrar una página](find.md): números del Catecismo y cómo funcionan los índices
+- [Índice de Escritura](../scripture/citation-index.md): versículos → páginas
+- [Glosario](glossary.md): definiciones breves
+- [Concilios y errores](councils.md): la historia en orden
+- [Fuentes](../sources.md): bibliografía completa
 
 ---
 
@@ -41,9 +41,9 @@ Cada itinerario es una lista breve de páginas que ya tienes. Nada extra que com
 
 Lee la enseñanza. Mira la Escritura. Si quieres demorarte, abre **Para el estudio** al final. Son las mismas cuatro preguntas en cada página doctrinal. Puedes ignorarlas.
 
-Luego ora algo breve: el [Padre nuestro](../prayer/lord's-prayer/), o una [lectio](../spiritual-formation/lectio/) sobre un versículo de la página.
+Luego ora algo breve: el [Padre nuestro](../prayer/lord's-prayer.md), o una [lectio](../spiritual-formation/lectio.md) sobre un versículo de la página.
 
 ---
 
 !!! tip "Una regla ligera"
-    Eucaristía dominical. Una página doctrinal a la semana. Una decena del Rosario o el Padre nuestro a diario. Eso ya es una [regla de vida](../spiritual-formation/rule-of-life/).
+    Eucaristía dominical. Una página doctrinal a la semana. Una decena del Rosario o el Padre nuestro a diario. Eso ya es una [regla de vida](../spiritual-formation/rule-of-life.md).

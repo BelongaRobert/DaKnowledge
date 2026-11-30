@@ -74,4 +74,4 @@ San Basilio Magno escribió: *«La doxología nos enseña la fe de la Iglesia en
 
 ---
 
-**[← Volver a Oración](../index/)**
+**[← Volver a Oración](../index.md)**

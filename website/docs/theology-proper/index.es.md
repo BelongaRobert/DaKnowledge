@@ -43,9 +43,9 @@ Dentro de la vida interior de la Trinidad, el Padre es el **principio sin princi
 
 | Tema | Descripción |
 |------|-------------|
-| [Atributos de Dios](attributes-of-god/) | Las perfecciones de la naturaleza divina: omnipotencia, omnisciencia, bondad, justicia, misericordia |
-| [Nombres de Dios](names-of-god/) | Cómo Dios se revela a sí mismo en la Escritura: Yahvé, Elohim, El Shaddai, Abba |
-| [Existencia de Dios](existence-of-god/) | Que Dios es: los caminos de la razón y el umbral de la revelación |
+| [Atributos de Dios](attributes-of-god.md) | Las perfecciones de la naturaleza divina: omnipotencia, omnisciencia, bondad, justicia, misericordia |
+| [Nombres de Dios](names-of-god.md) | Cómo Dios se revela a sí mismo en la Escritura: Yahvé, Elohim, El Shaddai, Abba |
+| [Existencia de Dios](existence-of-god.md) | Que Dios es: los caminos de la razón y el umbral de la revelación |
 
 ---
 
@@ -54,6 +54,6 @@ Dentro de la vida interior de la Trinidad, el Padre es el **principio sin princi
 
 ---
 
-*Véase también: [La Santísima Trinidad](../trinity/), la doctrina completa del Dios trino*
+*Véase también: [La Santísima Trinidad](../trinity/index.md), la doctrina completa del Dios trino*
 
 --8<-- "includes/study-prompts.es.md"

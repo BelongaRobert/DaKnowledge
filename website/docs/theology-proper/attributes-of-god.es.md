@@ -130,6 +130,6 @@ Contemplar los atributos de Dios es ser atraído a la adoración. No estudiamos 
 > *«El temor del Señor es el principio de la sabiduría, y el conocimiento del Santo es inteligencia.»*  
 > — Proverbios 9:10
 
-*Véase también: [Nombres de Dios](names-of-god/)*
+*Véase también: [Nombres de Dios](names-of-god.md)*
 
 --8<-- "includes/study-prompts.es.md"

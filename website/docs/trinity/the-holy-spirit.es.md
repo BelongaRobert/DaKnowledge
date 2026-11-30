@@ -72,7 +72,7 @@ Sabiduría, entendimiento, consejo, fortaleza, ciencia, piedad y temor del Seño
 
 Estos dones no son talentos naturales, sino dones sobrenaturales que perfeccionan las virtudes y nos capacitan para responder a la gracia de Dios.
 
-Para más sobre los dones, véase [Pneumatología: Dones espirituales](../pneumatology/spiritual-gifts/).
+Para más sobre los dones, véase [Pneumatología: Dones espirituales](../pneumatology/spiritual-gifts.md).
 
 ---
 
@@ -92,6 +92,6 @@ El Espíritu preserva a la Iglesia en la verdad, guía su Magisterio, santifica 
 
 ---
 
-*Véase también: [Dios Padre](the-father/) | [Dios Hijo](the-son/) | [Pneumatología](../pneumatology/)*
+*Véase también: [Dios Padre](the-father.md) | [Dios Hijo](the-son.md) | [Pneumatología](../pneumatology/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

@@ -59,6 +59,6 @@ La libertad es el poder de actuar o de no actuar, y así de realizar actos delib
 
 ---
 
-*Véase también: [Virtud y pecado](virtue-and-sin/) | [Reconciliación](../sacraments/reconciliation/) | [Elección](../soteriology/election/)*
+*Véase también: [Virtud y pecado](virtue-and-sin.md) | [Reconciliación](../sacraments/reconciliation.md) | [Elección](../soteriology/election.md)*
 
 --8<-- "includes/study-prompts.es.md"

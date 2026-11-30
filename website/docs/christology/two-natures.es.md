@@ -114,6 +114,6 @@ En este sentido, Jesús es la **Cabeza** del Cuerpo (la Iglesia), y toda gracia 
 
 ---
 
-*Véase también: [Unión hipostática](hypostatic-union/) | [Persona de Cristo](person-of-christ/) | [Obra de Cristo](work-of-christ/)*
+*Véase también: [Unión hipostática](hypostatic-union.md) | [Persona de Cristo](person-of-christ.md) | [Obra de Cristo](work-of-christ.md)*
 
 --8<-- "includes/study-prompts.es.md"
