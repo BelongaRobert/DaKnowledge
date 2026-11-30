@@ -185,4 +185,4 @@ La oración contemplativa no nos hace escapar del mundo, sino que nos transforma
 
 ---
 
-**[← Volver a Formas de oración](../index#forms-of-prayer)**
+**[← Volver a Formas de oración](../index.md#forms-of-prayer)**

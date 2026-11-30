@@ -28,7 +28,7 @@ Isabel llama a María «la madre de mi Señor». El Concilio de Éfeso (431) def
 
 María no es madre de la naturaleza divina. Es madre de la **persona** que es Dios. Las madres dan a luz personas, no naturalezas en abstracto. Porque la persona a quien dio a luz es el Hijo, se la llama con razón Madre de Dios.
 
-Este es el mismo misterio que la [Unión hipostática](../christology/hypostatic-union/). Nestorio quiso proteger a Dios llamando a María solo *Christotokos*, madre de Cristo. La Iglesia respondió que un Cristo que no es Dios en el seno de María no es el Cristo del Evangelio.
+Este es el mismo misterio que la [Unión hipostática](../christology/hypostatic-union.md). Nestorio quiso proteger a Dios llamando a María solo *Christotokos*, madre de Cristo. La Iglesia respondió que un Cristo que no es Dios en el seno de María no es el Cristo del Evangelio.
 
 > *"Y el Verbo se hizo carne y habitó entre nosotros."*  
 > — Juan 1:14
@@ -57,6 +57,6 @@ Esta maternidad es intercesión, no sustitución. Hay un solo mediador (1 Timote
 
 ---
 
-*Véase también: [Inmaculada Concepción](immaculate-conception/) | [Persona de Cristo](../christology/person-of-christ/) | [Ave María](../prayer/hail-mary/)*
+*Véase también: [Inmaculada Concepción](immaculate-conception.md) | [Persona de Cristo](../christology/person-of-christ.md) | [Ave María](../prayer/hail-mary.md)*
 
 --8<-- "includes/study-prompts.es.md"

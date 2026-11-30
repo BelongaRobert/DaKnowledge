@@ -93,6 +93,6 @@ Los pecados veniales no destruyen la gracia, pero debilitan el alma y la dispone
 
 ---
 
-*Véase también: [Bautismo](baptism/) | [Eucaristía](eucharist/) | [Unción de los enfermos](anointing/) | [Visión general de los sacramentos](index/)*
+*Véase también: [Bautismo](baptism.md) | [Eucaristía](eucharist.md) | [Unción de los enfermos](anointing.md) | [Visión general de los sacramentos](index.md)*
 
 --8<-- "includes/study-prompts.es.md"

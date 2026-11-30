@@ -100,6 +100,6 @@ La Iglesia es santa en su Cabeza, Cristo, que está sin pecado. Es santa en los 
 
 ---
 
-*Véase también: [Gobierno de la Iglesia](church-government/) | [Sacramentos](../sacraments/) | [La Trinidad](../trinity/)*
+*Véase también: [Gobierno de la Iglesia](church-government.md) | [Sacramentos](../sacraments/index.md) | [La Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

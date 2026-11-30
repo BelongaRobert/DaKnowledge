@@ -142,6 +142,6 @@ Esta llamada a la perfección no es una exigencia aplastante, sino una promesa: 
 
 ---
 
-*Véase también: [Justificación](justification/) | [Expiación](atonement/) | [La obra del Espíritu](../pneumatology/work-of-the-spirit/)*
+*Véase también: [Justificación](justification.md) | [Expiación](atonement.md) | [La obra del Espíritu](../pneumatology/work-of-the-spirit.md)*
 
 --8<-- "includes/study-prompts.es.md"

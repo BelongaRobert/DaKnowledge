@@ -252,4 +252,4 @@ Rosa mística, Torre de David, Torre de marfil, Casa de oro, Arca de la Alianza,
 
 ---
 
-**[← Volver a Formas de oración](../index#forms-of-prayer)**
+**[← Volver a Formas de oración](../index.md#forms-of-prayer)**

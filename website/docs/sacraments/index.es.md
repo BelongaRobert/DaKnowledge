@@ -21,17 +21,17 @@ Los sacramentos son **signos eficaces de la gracia**, instituidos por Cristo y c
 La Iglesia católica reconoce **siete sacramentos**, cada uno correspondiente a una etapa o dimensión de la vida cristiana:
 
 ### Sacramentos de la iniciación
-- [**Bautismo**](baptism/): Nacimiento a la nueva vida en Cristo; perdón del pecado original y de los pecados actuales
-- [**Confirmación**](confirmation/): Sellados con el Espíritu Santo; fortalecidos para la misión y la batalla espiritual
-- [**Eucaristía**](eucharist/): El Cuerpo y la Sangre de Cristo; alimento del alma y fuente de la vida cristiana
+- [**Bautismo**](baptism.md): Nacimiento a la nueva vida en Cristo; perdón del pecado original y de los pecados actuales
+- [**Confirmación**](confirmation.md): Sellados con el Espíritu Santo; fortalecidos para la misión y la batalla espiritual
+- [**Eucaristía**](eucharist.md): El Cuerpo y la Sangre de Cristo; alimento del alma y fuente de la vida cristiana
 
 ### Sacramentos de curación
-- [**Reconciliación**](reconciliation/): Perdón de los pecados después del Bautismo; restaura la gracia perdida por el pecado
-- [**Unción de los enfermos**](anointing/): Fortaleza, curación y preparación para la muerte; consuelo en la enfermedad
+- [**Reconciliación**](reconciliation.md): Perdón de los pecados después del Bautismo; restaura la gracia perdida por el pecado
+- [**Unción de los enfermos**](anointing.md): Fortaleza, curación y preparación para la muerte; consuelo en la enfermedad
 
 ### Sacramentos al servicio de la comunión
-- [**Orden sagrado**](holy-orders/): Consagración de obispos, presbíteros y diáconos para el servicio de la Iglesia
-- [**Matrimonio**](matrimony/): Alianza de amor entre esposo y esposa; signo del amor de Cristo por la Iglesia
+- [**Orden sagrado**](holy-orders.md): Consagración de obispos, presbíteros y diáconos para el servicio de la Iglesia
+- [**Matrimonio**](matrimony.md): Alianza de amor entre esposo y esposa; signo del amor de Cristo por la Iglesia
 
 ---
 
@@ -85,6 +85,6 @@ Los sacramentales no confieren la gracia del mismo modo que los sacramentos, per
 
 ---
 
-*Véase también: [Eclesiología: Naturaleza de la Iglesia](../ecclesiology/nature-of-the-church/) | [La Santísima Trinidad](../trinity/) | [Cristología](../christology/)*
+*Véase también: [Eclesiología: Naturaleza de la Iglesia](../ecclesiology/nature-of-the-church.md) | [La Santísima Trinidad](../trinity/index.md) | [Cristología](../christology/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

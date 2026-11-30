@@ -89,4 +89,4 @@ Esta tradicional devoción combina el Ave María con la reflexión sobre la Enca
 
 ---
 
-*Véase también: [Mariología](../mariology/) | [Madre de Dios](../mariology/theotokos/) | [Oración](index/)*
+*Véase también: [Mariología](../mariology/index.md) | [Madre de Dios](../mariology/theotokos.md) | [Oración](index.md)*

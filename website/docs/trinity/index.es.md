@@ -40,10 +40,10 @@ Este orden (*taxis*) no es una jerarquía de dignidad. Las tres personas son coi
 
 | Tema | Descripción |
 |------|-------------|
-| [Dios Padre](the-father/) | La fuente no originada; Creador, el que envía y Padre adoptivo |
-| [Dios Hijo](the-son/) | El Verbo eterno, engendrado, no creado, que se hizo carne |
-| [El Espíritu Santo](the-holy-spirit/) | Señor y dador de vida, que procede como Amor |
-| [Económica e inmanente](economic-immanent/) | Dios en sí mismo y Dios hacia nosotros; las misiones revelan las procesiones |
+| [Dios Padre](the-father.md) | La fuente no originada; Creador, el que envía y Padre adoptivo |
+| [Dios Hijo](the-son.md) | El Verbo eterno, engendrado, no creado, que se hizo carne |
+| [El Espíritu Santo](the-holy-spirit.md) | Señor y dador de vida, que procede como Amor |
+| [Económica e inmanente](economic-immanent.md) | Dios en sí mismo y Dios hacia nosotros; las misiones revelan las procesiones |
 
 ---
 
@@ -51,7 +51,7 @@ Este orden (*taxis*) no es una jerarquía de dignidad. Las tres personas son coi
 
 Comience por las personas; después, la distinción entre la Trinidad inmanente y la Trinidad económica. Esa distinción guarda a la vez de dos errores: el modalismo (tres máscaras, una persona) y el subordinacionismo (un Hijo o un Espíritu menores).
 
-Para la esencia divina compartida por las tres personas, véase [Teología propiamente dicha](../theology-proper/). Para el Hijo hecho hombre, véase [Cristología](../christology/). Para el Espíritu en la Iglesia, véase [Pneumatología](../pneumatology/).
+Para la esencia divina compartida por las tres personas, véase [Teología propiamente dicha](../theology-proper/index.md). Para el Hijo hecho hombre, véase [Cristología](../christology/index.md). Para el Espíritu en la Iglesia, véase [Pneumatología](../pneumatology/index.md).
 
 ---
 
@@ -60,6 +60,6 @@ Para la esencia divina compartida por las tres personas, véase [Teología propi
 
 ---
 
-*Véase también: [Teología propiamente dicha](../theology-proper/) | [Cristología](../christology/) | [Pneumatología](../pneumatology/)*
+*Véase también: [Teología propiamente dicha](../theology-proper/index.md) | [Cristología](../christology/index.md) | [Pneumatología](../pneumatology/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

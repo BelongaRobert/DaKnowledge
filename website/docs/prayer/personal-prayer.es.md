@@ -146,4 +146,4 @@ La oración personal es la escuela donde aprendemos a amar a Dios y a oír su vo
 
 ---
 
-**[← Volver a Formas de oración](../index#forms-of-prayer)**
+**[← Volver a Formas de oración](../index.md#forms-of-prayer)**

@@ -125,11 +125,11 @@ Explore nuestra investigación sobre reliquias individuales:
 
 | Reliquia | Descripción |
 |-------|-------------|
-| [La Sábana Santa de Turín](shroud-of-turin/) | Lienzo funerario con la imagen de un hombre crucificado; análisis científico exhaustivo |
-| [La Vera Cruz](true-cross/) | Fragmentos de la cruz de Cristo, desde el descubrimiento de santa Helena hasta la veneración moderna |
-| [La Corona de espinas](crown-of-thorns/) | El sufrimiento regio de Cristo: historia, devoción y el incendio de Notre-Dame |
-| [La Santa Lanza](holy-lance/) | La lanza que atravesó el costado de Cristo, de Longinos a Viena |
-| [El Velo de la Verónica y el Sudario de Oviedo](veil-of-veronica/) | Imágenes santas del rostro «no hechas por manos humanas»: tradición y estudio científico |
+| [La Sábana Santa de Turín](shroud-of-turin.md) | Lienzo funerario con la imagen de un hombre crucificado; análisis científico exhaustivo |
+| [La Vera Cruz](true-cross.md) | Fragmentos de la cruz de Cristo, desde el descubrimiento de santa Helena hasta la veneración moderna |
+| [La Corona de espinas](crown-of-thorns.md) | El sufrimiento regio de Cristo: historia, devoción y el incendio de Notre-Dame |
+| [La Santa Lanza](holy-lance.md) | La lanza que atravesó el costado de Cristo, de Longinos a Viena |
+| [El Velo de la Verónica y el Sudario de Oviedo](veil-of-veronica.md) | Imágenes santas del rostro «no hechas por manos humanas»: tradición y estudio científico |
 
 <div class="divider-sacred"></div>
 

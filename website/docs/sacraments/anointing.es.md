@@ -80,6 +80,6 @@ Juntos, la Unción de los enfermos, la Reconciliación y el Viático forman los 
 
 ---
 
-*Véase también: [Reconciliación](reconciliation/) | [Eucaristía](eucharist/) | [Visión general de los sacramentos](index/)*
+*Véase también: [Reconciliación](reconciliation.md) | [Eucaristía](eucharist.md) | [Visión general de los sacramentos](index.md)*
 
 --8<-- "includes/study-prompts.es.md"

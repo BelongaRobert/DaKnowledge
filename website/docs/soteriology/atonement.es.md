@@ -124,6 +124,6 @@ Cristo no murió solo por amigos, sino por enemigos (Romanos 5:8-10). Este es el
 
 ---
 
-*Véase también: [Justificación](justification/) | [Santificación](sanctification/) | [La obra de Cristo](../christology/work-of-christ/)*
+*Véase también: [Justificación](justification.md) | [Santificación](sanctification.md) | [La obra de Cristo](../christology/work-of-christ.md)*
 
 --8<-- "includes/study-prompts.es.md"

@@ -103,6 +103,6 @@ No son dos Trinidades separadas, sino un solo Dios: **«El misterio de la Santí
 
 ---
 
-*Véase también: [Dios Padre](the-father/) | [Dios Hijo](the-son/) | [El Espíritu Santo](the-holy-spirit/)*
+*Véase también: [Dios Padre](the-father.md) | [Dios Hijo](the-son.md) | [El Espíritu Santo](the-holy-spirit.md)*
 
 --8<-- "includes/study-prompts.es.md"

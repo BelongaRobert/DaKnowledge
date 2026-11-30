@@ -161,4 +161,4 @@ La oración litúrgica requiere **participación activa**: no solo asistencia, s
 
 ---
 
-**[← Volver a Formas de oración](../index#forms-of-prayer)**
+**[← Volver a Formas de oración](../index.md#forms-of-prayer)**

@@ -50,7 +50,7 @@ Estas vías no sustituyen a la Escritura. Despejan el terreno para que «YO SOY 
 
 ## Lo que la razón no puede hacer
 
-La razón puede saber que Dios es, que es uno y que es la fuente de todo lo que es. No puede, por sí sola, conocer la Trinidad, la Encarnación o la vida de la gracia. Esas verdades son reveladas. La existencia de Dios es el umbral; [la Trinidad](../trinity/) es la casa.
+La razón puede saber que Dios es, que es uno y que es la fuente de todo lo que es. No puede, por sí sola, conocer la Trinidad, la Encarnación o la vida de la gracia. Esas verdades son reveladas. La existencia de Dios es el umbral; [la Trinidad](../trinity/index.md) es la casa.
 
 La Iglesia rechaza también dos errores opuestos: el **fideísmo**, que trata la razón como inútil, y el **racionalismo**, que trata el misterio como un embarazo.
 
@@ -58,7 +58,7 @@ La Iglesia rechaza también dos errores opuestos: el **fideísmo**, que trata la
 
 ## El Nombre y la pregunta
 
-Preguntar si Dios existe es ya situarse ante la cuestión del ser. Las criaturas *tienen* existencia. Dios *es* la existencia. Por eso los atributos tratados en [Atributos de Dios](attributes-of-god/) no son ornamentos añadidos a una deidad que primero inventamos. Nombran a Aquel cuya esencia es ser.
+Preguntar si Dios existe es ya situarse ante la cuestión del ser. Las criaturas *tienen* existencia. Dios *es* la existencia. Por eso los atributos tratados en [Atributos de Dios](attributes-of-god.md) no son ornamentos añadidos a una deidad que primero inventamos. Nombran a Aquel cuya esencia es ser.
 
 > *«Dios dijo a Moisés: “YO SOY EL QUE SOY.”»*  
 > — Éxodo 3:14
@@ -70,6 +70,6 @@ Preguntar si Dios existe es ya situarse ante la cuestión del ser. Las criaturas
 
 ---
 
-*Véase también: [Atributos de Dios](attributes-of-god/) | [Nombres de Dios](names-of-god/) | [La Santísima Trinidad](../trinity/)*
+*Véase también: [Atributos de Dios](attributes-of-god.md) | [Nombres de Dios](names-of-god.md) | [La Santísima Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

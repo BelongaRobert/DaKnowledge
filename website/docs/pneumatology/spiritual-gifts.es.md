@@ -133,6 +133,6 @@ Todos los dones espirituales están destinados a servir a la edificación del Cu
 
 ---
 
-*Véase también: [Obra del Espíritu](work-of-the-spirit/) | [Persona del Espíritu](person-of-the-spirit/) | [La Trinidad](../trinity/the-holy-spirit/)*
+*Véase también: [Obra del Espíritu](work-of-the-spirit.md) | [Persona del Espíritu](person-of-the-spirit.md) | [La Trinidad](../trinity/the-holy-spirit.md)*
 
 --8<-- "includes/study-prompts.es.md"

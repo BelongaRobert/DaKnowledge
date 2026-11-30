@@ -99,6 +99,6 @@ Sin embargo, esta dignidad es también una **carga**. El sacerdote es llamado a 
 
 ---
 
-*Véase también: [Eclesiología: Gobierno de la Iglesia](../ecclesiology/church-government/) | [Visión general de los sacramentos](index/) | [Matrimonio](matrimony/)*
+*Véase también: [Eclesiología: Gobierno de la Iglesia](../ecclesiology/church-government.md) | [Visión general de los sacramentos](index.md) | [Matrimonio](matrimony.md)*
 
 --8<-- "includes/study-prompts.es.md"

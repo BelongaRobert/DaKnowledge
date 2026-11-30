@@ -24,10 +24,10 @@ La fe católica no opone la Escritura a la Tradición. Ambas brotan de la misma 
 
 | Tema | Descripción |
 |-------|-------------|
-| [Inspiración bíblica](inspiration/) | Autoría inspirada por Dios, sin dictado mecánico |
-| [Canon bíblico](canon/) | Los 73 libros de la Biblia católica, incluidos los deuterocanónicos |
-| [Interpretación bíblica](interpretation/) | Hermenéutica en la Iglesia: cuatro sentidos y lectio divina |
-| [Índice de citas bíblicas](citation-index/) | Versículos citados en el sitio publicado |
+| [Inspiración bíblica](inspiration.md) | Autoría inspirada por Dios, sin dictado mecánico |
+| [Canon bíblico](canon.md) | Los 73 libros de la Biblia católica, incluidos los deuterocanónicos |
+| [Interpretación bíblica](interpretation.md) | Hermenéutica en la Iglesia: cuatro sentidos y lectio divina |
+| [Índice de citas bíblicas](citation-index.md) | Versículos citados en el sitio publicado |
 
 ---
 
@@ -44,7 +44,7 @@ La lectura privada es buena. La lectura privada *al margen de la Iglesia* es el 
 
 ## En la vida de la Iglesia
 
-La Escritura se proclama en la Misa, se reza en la Liturgia de las Horas y se recibe en la lectio divina. Para las oraciones que nacen de esa lectura, véase [Oración](../prayer/). Para cómo el Verbo se hizo carne, véase [Cristología](../christology/).
+La Escritura se proclama en la Misa, se reza en la Liturgia de las Horas y se recibe en la lectio divina. Para las oraciones que nacen de esa lectura, véase [Oración](../prayer/index.md). Para cómo el Verbo se hizo carne, véase [Cristología](../christology/index.md).
 
 ---
 
@@ -53,6 +53,6 @@ La Escritura se proclama en la Misa, se reza en la Liturgia de las Horas y se re
 
 ---
 
-*Véase también: [Inspiración](inspiration/) | [Canon](canon/) | [Interpretación](interpretation/) | [Índice de citas bíblicas](citation-index/) | [Oración](../prayer/)*
+*Véase también: [Inspiración](inspiration.md) | [Canon](canon.md) | [Interpretación](interpretation.md) | [Índice de citas bíblicas](citation-index.md) | [Oración](../prayer/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

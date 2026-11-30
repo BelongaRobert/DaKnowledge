@@ -8,7 +8,7 @@ tags:
 
 # Guía de conversación
 
-Para un grupo parroquial. Una página del [itinerario parroquial](../study/tracks/#parish). Veinte minutos. Las mismas cuatro preguntas en español y en inglés.
+Para un grupo parroquial. Una página del [itinerario parroquial](../study/tracks.md#parish). Veinte minutos. Las mismas cuatro preguntas en español y en inglés.
 
 El líder ya leyó la página. No se pide al grupo que lea todo el sitio.
 
@@ -21,7 +21,7 @@ El líder ya leyó la página. No se pide al grupo que lea todo el sitio.
 3. ¿En qué solemos equivocarnos cuando hablamos de esto?
 4. ¿Qué acto de oración o de caridad, esta semana, correspondería a la página?
 
-Cierren con el [Padre nuestro](../prayer/lord's-prayer/) o el [Ave María](../prayer/hail-mary/).
+Cierren con el [Padre nuestro](../prayer/lord's-prayer.md) o el [Ave María](../prayer/hail-mary.md).
 
 ---
 
@@ -32,8 +32,8 @@ Cierren con el [Padre nuestro](../prayer/lord's-prayer/) o el [Ave María](../pr
 3. Where do we get this wrong in ordinary talk?
 4. What is one act of prayer or charity this week that would match the page?
 
-Close with the [Our Father](../prayer/lord's-prayer/) or the [Hail Mary](../prayer/hail-mary/).
+Close with the [Our Father](../prayer/lord's-prayer.md) or the [Hail Mary](../prayer/hail-mary.md).
 
 ---
 
-*Véase también: [Itinerario parroquial](../study/tracks/#parish) | [Reflexión sobre el discipulado](discipleship-reflection/)*
+*Véase también: [Itinerario parroquial](../study/tracks.md#parish) | [Reflexión sobre el discipulado](discipleship-reflection.md)*

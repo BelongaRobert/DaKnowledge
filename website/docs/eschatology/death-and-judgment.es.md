@@ -35,7 +35,7 @@ El **juicio final** (universal) en la venida de Cristo no invertirá el juicio p
 
 ## El sentido cristiano de morir
 
-El Bautismo ya nos ha unido a la muerte de Cristo (Romanos 6:3-4). La [Unción de los enfermos](../sacraments/anointing/) y el Viático preparan al moribundo para hacer explícita esa unión. Morir «en el Señor» es dejar que el último acto sea un acto de fe, esperanza y caridad.
+El Bautismo ya nos ha unido a la muerte de Cristo (Romanos 6:3-4). La [Unción de los enfermos](../sacraments/anointing.md) y el Viático preparan al moribundo para hacer explícita esa unión. Morir «en el Señor» es dejar que el último acto sea un acto de fe, esperanza y caridad.
 
 El Ave María pide ayuda «ahora y en la hora de nuestra muerte» porque la última hora sigue siendo una hora de libertad y de necesidad.
 
@@ -43,7 +43,7 @@ El Ave María pide ayuda «ahora y en la hora de nuestra muerte» porque la últ
 
 ## Recordar a los difuntos
 
-La Iglesia ora por los muertos. Esa oración solo tiene sentido si la historia no termina en la tumba, y si algunos de los muertos aún pueden ser ayudados. Véase [Cielo, infierno y purgatorio](last-things/).
+La Iglesia ora por los muertos. Esa oración solo tiene sentido si la historia no termina en la tumba, y si algunos de los muertos aún pueden ser ayudados. Véase [Cielo, infierno y purgatorio](last-things.md).
 
 ---
 
@@ -52,6 +52,6 @@ La Iglesia ora por los muertos. Esa oración solo tiene sentido si la historia n
 
 ---
 
-*Véase también: [Novísimos](last-things/) | [Unción de los enfermos](../sacraments/anointing/) | [Expiación](../soteriology/atonement/)*
+*Véase también: [Novísimos](last-things.md) | [Unción de los enfermos](../sacraments/anointing.md) | [Expiación](../soteriology/atonement.md)*
 
 --8<-- "includes/study-prompts.es.md"

@@ -121,6 +121,6 @@ Contemplar la persona de Cristo es situarse ante el mayor misterio del universo:
 > *«Lo que era visible en nuestro Salvador ha pasado a sus misterios.»*  
 > — San León Magno
 
-*Véase también: [Unión hipostática](hypostatic-union/) | [Dos naturalezas](two-natures/) | [Obra de Cristo](work-of-christ/)*
+*Véase también: [Unión hipostática](hypostatic-union.md) | [Dos naturalezas](two-natures.md) | [Obra de Cristo](work-of-christ.md)*
 
 --8<-- "includes/study-prompts.es.md"

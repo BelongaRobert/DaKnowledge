@@ -107,6 +107,6 @@ Porque Cristo está verdaderamente presente en la Hostia consagrada, la Iglesia 
 
 ---
 
-*Véase también: [Bautismo](baptism/) | [Confirmación](confirmation/) | [Visión general de los sacramentos](index/)*
+*Véase también: [Bautismo](baptism.md) | [Confirmación](confirmation.md) | [Visión general de los sacramentos](index.md)*
 
 --8<-- "includes/study-prompts.es.md"

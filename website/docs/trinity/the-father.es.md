@@ -95,6 +95,6 @@ La paternidad de Dios no es metafórica. Es real, aunque analógica. Dios es Pad
 
 ---
 
-*Véase también: [El Hijo](the-son/) | [El Espíritu Santo](the-holy-spirit/) | [Trinidad económica e inmanente](economic-immanent/)*
+*Véase también: [El Hijo](the-son.md) | [El Espíritu Santo](the-holy-spirit.md) | [Trinidad económica e inmanente](economic-immanent.md)*
 
 --8<-- "includes/study-prompts.es.md"

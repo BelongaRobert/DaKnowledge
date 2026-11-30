@@ -90,6 +90,6 @@ Escritura y Tradición brotan de la misma fuente divina: el Evangelio de Cristo 
 
 ---
 
-*Véase también: [Inspiración bíblica](inspiration/) | [Interpretación bíblica](interpretation/) | [La Santísima Trinidad](../trinity/)*
+*Véase también: [Inspiración bíblica](inspiration.md) | [Interpretación bíblica](interpretation.md) | [La Santísima Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

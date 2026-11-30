@@ -26,7 +26,7 @@ La mariología es la enseñanza de la Iglesia acerca de la Santísima Virgen Mar
 
 DaKnowledge se organiza en torno al Dios trino. María es la primera en recibir a ese Dios en la carne. Ella es Theotokos, Madre de Dios, porque el que concibió es el Hijo eterno. No es una cuarta persona de la Trinidad. Es la criatura en quien la Encarnación se hace visible.
 
-La Iglesia la venera (*hyperdulia*). No la adora. La adoración (*latria*) pertenece solo a Dios. El [Ave María](../prayer/hail-mary/) es una oración de alabanza y petición, no una transferencia de divinidad.
+La Iglesia la venera (*hyperdulia*). No la adora. La adoración (*latria*) pertenece solo a Dios. El [Ave María](../prayer/hail-mary.md) es una oración de alabanza y petición, no una transferencia de divinidad.
 
 ---
 
@@ -34,9 +34,9 @@ La Iglesia la venera (*hyperdulia*). No la adora. La adoración (*latria*) perte
 
 | Tema | Descripción |
 |------|-------------|
-| [Madre de Dios](theotokos/) | Theotokos: Éfeso (431) y la persona de Cristo |
-| [Inmaculada Concepción](immaculate-conception/) | Preservada del pecado original desde el primer instante de su concepción |
-| [Asunción](assumption/) | Asunta en cuerpo y alma a la gloria celeste |
+| [Madre de Dios](theotokos.md) | Theotokos: Éfeso (431) y la persona de Cristo |
+| [Inmaculada Concepción](immaculate-conception.md) | Preservada del pecado original desde el primer instante de su concepción |
+| [Asunción](assumption.md) | Asunta en cuerpo y alma a la gloria celeste |
 
 ---
 
@@ -54,6 +54,6 @@ Es hija de Sión, la nueva Eva y la primera discípula. Su *fiat* («hágase en 
 
 ---
 
-*Véase también: [Cristología](../christology/) | [Ave María](../prayer/hail-mary/) | [El Espíritu Santo](../trinity/the-holy-spirit/)*
+*Véase también: [Cristología](../christology/index.md) | [Ave María](../prayer/hail-mary.md) | [El Espíritu Santo](../trinity/the-holy-spirit.md)*
 
 --8<-- "includes/study-prompts.es.md"

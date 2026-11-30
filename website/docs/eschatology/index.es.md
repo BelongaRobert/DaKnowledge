@@ -23,7 +23,7 @@ La escatología es la doctrina de los novísimos: muerte, juicio, cielo, infiern
 
 El reino está presente en misterio en la Iglesia y los sacramentos. Aún no está consumado. La esperanza cristiana no es optimismo. Es la virtud teologal que aguarda lo que Cristo ya ha comenzado.
 
-La [Asunción](../mariology/assumption/) es un signo de esa esperanza en una de nosotros. La Eucaristía es prenda de la gloria futura. Las mismas reliquias solo tienen sentido si el cuerpo está destinado a la resurrección.
+La [Asunción](../mariology/assumption.md) es un signo de esa esperanza en una de nosotros. La Eucaristía es prenda de la gloria futura. Las mismas reliquias solo tienen sentido si el cuerpo está destinado a la resurrección.
 
 ---
 
@@ -31,14 +31,14 @@ La [Asunción](../mariology/assumption/) es un signo de esa esperanza en una de 
 
 | Tema | Descripción |
 |------|-------------|
-| [Muerte y juicio](death-and-judgment/) | Juicio particular, la particularidad de cada vida ante Dios |
-| [Cielo, infierno y purgatorio](last-things/) | Los estados finales y la purificación de los salvados |
+| [Muerte y juicio](death-and-judgment.md) | Juicio particular, la particularidad de cada vida ante Dios |
+| [Cielo, infierno y purgatorio](last-things.md) | Los estados finales y la purificación de los salvados |
 
 ---
 
 ## Los últimos artículos del Credo
 
-«Creo en la resurrección de la carne y en la vida eterna». Esas palabras cierran el [Credo de los Apóstoles](../prayer/apostles-creed/). No son una metáfora del recuerdo afectuoso. El mismo Dios que formó el cuerpo lo resucitará.
+«Creo en la resurrección de la carne y en la vida eterna». Esas palabras cierran el [Credo de los Apóstoles](../prayer/apostles-creed.md). No son una metáfora del recuerdo afectuoso. El mismo Dios que formó el cuerpo lo resucitará.
 
 > *"Porque es preciso que esto corruptible se vista de incorrupción, y esto mortal se vista de inmortalidad."*  
 > — 1 Corintios 15:53
@@ -50,6 +50,6 @@ La [Asunción](../mariology/assumption/) es un signo de esa esperanza en una de 
 
 ---
 
-*Véase también: [Obra de Cristo](../christology/work-of-christ/) | [La Eucaristía](../sacraments/eucharist/) | [Asunción](../mariology/assumption/)*
+*Véase también: [Obra de Cristo](../christology/work-of-christ.md) | [La Eucaristía](../sacraments/eucharist.md) | [Asunción](../mariology/assumption.md)*
 
 --8<-- "includes/study-prompts.es.md"

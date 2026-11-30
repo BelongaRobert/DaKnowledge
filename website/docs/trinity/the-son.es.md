@@ -48,7 +48,7 @@ El Hijo, que es eternamente Dios, se hizo hombre en Jesús de Nazaret. Esta es l
 
 El Hijo asumió una verdadera naturaleza humana —cuerpo, alma, intelecto, voluntad— sin dejar de ser Dios. En Jesucristo hay **dos naturalezas** (divina y humana) unidas en **una sola persona divina**.
 
-Para más sobre la unión de las naturalezas, véase [Cristología: Unión hipostática](../christology/hypostatic-union/).
+Para más sobre la unión de las naturalezas, véase [Cristología: Unión hipostática](../christology/hypostatic-union.md).
 
 ---
 
@@ -96,6 +96,6 @@ Nuestra filiación es real, pero no natural: es sobrenatural, dada por gracia y 
 
 ---
 
-*Véase también: [Dios Padre](the-father/) | [El Espíritu Santo](the-holy-spirit/) | [Cristología](../christology/)*
+*Véase también: [Dios Padre](the-father.md) | [El Espíritu Santo](the-holy-spirit.md) | [Cristología](../christology/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

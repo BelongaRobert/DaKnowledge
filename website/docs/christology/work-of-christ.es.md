@@ -132,6 +132,6 @@ Cristo volverá en gloria a juzgar a vivos y muertos (Mateo 25:31-46). En ese mo
 
 ---
 
-*Véase también: [Soteriología](../soteriology/) | [Unión hipostática](hypostatic-union/) | [La Santísima Trinidad](../trinity/)*
+*Véase también: [Soteriología](../soteriology/index.md) | [Unión hipostática](hypostatic-union.md) | [La Santísima Trinidad](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.es.md"

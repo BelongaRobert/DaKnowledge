@@ -152,6 +152,6 @@ Jesús manifiesta el nombre del Padre no pronunciando las sílabas YHWH, sino re
 
 Cada nombre de Dios es una invitación. Elohim nos llama a confiar en el Creador. Yahvé nos llama a la fidelidad de la alianza. Abba nos llama al abrazo íntimo de la filiación divina. Los nombres de Dios no son datos teológicos secos: son la revelación viva de Aquel que nos busca, nos salva y nos santifica.
 
-*Véase también: [Atributos de Dios](attributes-of-god/)*
+*Véase también: [Atributos de Dios](attributes-of-god.md)*
 
 --8<-- "includes/study-prompts.es.md"

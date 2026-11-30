@@ -120,6 +120,6 @@ La unión hipostática es el mayor de todos los misterios: mayor que la creació
 > *«El Hijo de Dios… trabajó con manos de hombre, pensó con inteligencia de hombre, obró con voluntad de hombre, amó con corazón de hombre. Nacido de la Virgen María, se ha hecho verdaderamente uno de nosotros, semejante en todo a nosotros, excepto en el pecado.»*  
 > — Catecismo de la Iglesia Católica, 470
 
-*Véase también: [Dos naturalezas](two-natures/) | [Persona de Cristo](person-of-christ/) | [Obra de Cristo](work-of-christ/)*
+*Véase también: [Dos naturalezas](two-natures.md) | [Persona de Cristo](person-of-christ.md) | [Obra de Cristo](work-of-christ.md)*
 
 --8<-- "includes/study-prompts.es.md"

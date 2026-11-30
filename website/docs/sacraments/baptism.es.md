@@ -99,6 +99,6 @@ La Iglesia también reconoce el **Bautismo de sangre**, cuando una persona muere
 
 ---
 
-*Véase también: [Confirmación](confirmation/) | [Eucaristía](eucharist/) | [Visión general de los sacramentos](index/)*
+*Véase también: [Confirmación](confirmation.md) | [Eucaristía](eucharist.md) | [Visión general de los sacramentos](index.md)*
 
 --8<-- "includes/study-prompts.es.md"
