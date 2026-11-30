@@ -41,7 +41,7 @@ cp api/.env.example api/.env
 npm run api
 ```
 
-See `api/README.md` and Study → Machine access (x402).
+See `api/README.md` (operator docs; not published on the public site).
 
 ## Checks
 

@@ -34,7 +34,6 @@ Cada itinerario es una lista breve de páginas que ya tienes. Nada extra que com
 - [Glosario](glossary/): definiciones breves
 - [Concilios y errores](councils/): la historia en orden
 - [Fuentes](../sources/): bibliografía completa
-- [Acceso para máquinas (x402)](developers/): API para agentes; el sitio mismo sigue siendo gratuito
 
 ---
 

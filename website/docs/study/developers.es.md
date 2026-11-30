@@ -7,6 +7,8 @@ tags:
   - x402
 ---
 
+<!-- Unpublished: excluded from MkDocs build (website/mkdocs.yml exclude_docs). Keep in repo for operators only. -->
+
 # Acceso para máquinas (x402)
 
 Este sitio web es gratuito. La búsqueda, los itinerarios de estudio y cada página doctrinal permanecen abiertos.
