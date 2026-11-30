@@ -23,7 +23,7 @@ Eschatology is the doctrine of the last things: death, judgment, heaven, hell, a
 
 The kingdom is present in mystery in the Church and the sacraments. It is not yet consummated. Christian hope is not optimism. It is the theological virtue that waits for what Christ has already begun.
 
-The [Assumption](../mariology/assumption/) is a sign of that hope in one of us. The Eucharist is a pledge of future glory. Relics themselves only make sense if the body is destined for resurrection.
+The [Assumption](../mariology/assumption.md) is a sign of that hope in one of us. The Eucharist is a pledge of future glory. Relics themselves only make sense if the body is destined for resurrection.
 
 ---
 
@@ -31,14 +31,14 @@ The [Assumption](../mariology/assumption/) is a sign of that hope in one of us. 
 
 | Topic | Description |
 |-------|-------------|
-| [Death and Judgment](death-and-judgment/) | Particular judgment, the particularity of each life before God |
-| [Heaven, Hell, and Purgatory](last-things/) | The final states, and the purification of the saved |
+| [Death and Judgment](death-and-judgment.md) | Particular judgment, the particularity of each life before God |
+| [Heaven, Hell, and Purgatory](last-things.md) | The final states, and the purification of the saved |
 
 ---
 
 ## The Creed's last articles
 
-"I believe in the resurrection of the body and life everlasting." Those words close the [Apostles' Creed](../prayer/apostles-creed/). They are not a metaphor for fond memory. The same God who formed the body will raise it.
+"I believe in the resurrection of the body and life everlasting." Those words close the [Apostles' Creed](../prayer/apostles-creed.md). They are not a metaphor for fond memory. The same God who formed the body will raise it.
 
 > *"For this perishable nature must put on the imperishable, and this mortal nature must put on immortality."*  
 > — 1 Corinthians 15:53
@@ -50,6 +50,6 @@ The [Assumption](../mariology/assumption/) is a sign of that hope in one of us. 
 
 ---
 
-*See also: [Work of Christ](../christology/work-of-christ/) | [The Eucharist](../sacraments/eucharist/) | [Assumption](../mariology/assumption/)*
+*See also: [Work of Christ](../christology/work-of-christ.md) | [The Eucharist](../sacraments/eucharist.md) | [Assumption](../mariology/assumption.md)*
 
 --8<-- "includes/study-prompts.md"

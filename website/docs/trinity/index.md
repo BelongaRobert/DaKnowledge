@@ -40,10 +40,10 @@ This order (*taxis*) is not a ranking of worth. The three persons are co-equal a
 
 | Topic | Description |
 |-------|-------------|
-| [God the Father](the-father/) | The unoriginate source; Creator, sender, and adoptive Father |
-| [God the Son](the-son/) | The eternal Word, begotten not made, who became flesh |
-| [The Holy Spirit](the-holy-spirit/) | The Lord and Giver of life, proceeding as Love |
-| [Economic & Immanent](economic-immanent/) | God in himself and God toward us; missions reveal processions |
+| [God the Father](the-father.md) | The unoriginate source; Creator, sender, and adoptive Father |
+| [God the Son](the-son.md) | The eternal Word, begotten not made, who became flesh |
+| [The Holy Spirit](the-holy-spirit.md) | The Lord and Giver of life, proceeding as Love |
+| [Economic & Immanent](economic-immanent.md) | God in himself and God toward us; missions reveal processions |
 
 ---
 
@@ -51,7 +51,7 @@ This order (*taxis*) is not a ranking of worth. The three persons are co-equal a
 
 Start with the persons, then the distinction between the immanent Trinity and the economic Trinity. That distinction guards two errors at once: modalism (three masks, one person) and subordinationism (a lesser Son or Spirit).
 
-For the divine essence shared by the three persons, see [Theology Proper](../theology-proper/). For the Son made man, see [Christology](../christology/). For the Spirit in the Church, see [Pneumatology](../pneumatology/).
+For the divine essence shared by the three persons, see [Theology Proper](../theology-proper/index.md). For the Son made man, see [Christology](../christology/index.md). For the Spirit in the Church, see [Pneumatology](../pneumatology/index.md).
 
 ---
 
@@ -60,6 +60,6 @@ For the divine essence shared by the three persons, see [Theology Proper](../the
 
 ---
 
-*See also: [Theology Proper](../theology-proper/) | [Christology](../christology/) | [Pneumatology](../pneumatology/)*
+*See also: [Theology Proper](../theology-proper/index.md) | [Christology](../christology/index.md) | [Pneumatology](../pneumatology/index.md)*
 
 --8<-- "includes/study-prompts.md"

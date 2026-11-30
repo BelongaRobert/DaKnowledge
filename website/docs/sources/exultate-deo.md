@@ -125,4 +125,4 @@ Given at Florence, in a public synodal session solemnly celebrated in the greate
 
 ---
 
-*See also: [Sources & Bibliography](../sources/) · [Councils and errors](../study/councils/) · [*Laetentur caeli*](laetentur-caeli/) · [*Moyses vir*](moyses-vir/) · [*Cantate Domino*](cantate-domino/)*
+*See also: [Sources & Bibliography](../sources.md) · [Councils and errors](../study/councils.md) · [*Laetentur caeli*](laetentur-caeli.md) · [*Moyses vir*](moyses-vir.md) · [*Cantate Domino*](cantate-domino.md)*

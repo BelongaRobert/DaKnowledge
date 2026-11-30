@@ -111,6 +111,6 @@ Yet the justified person can also **lose grace** through mortal sin. This is why
 
 ---
 
-*See also: [Sanctification](sanctification/) | [Atonement](atonement/) | [Election](election/)*
+*See also: [Sanctification](sanctification.md) | [Atonement](atonement.md) | [Election](election.md)*
 
 --8<-- "includes/study-prompts.md"

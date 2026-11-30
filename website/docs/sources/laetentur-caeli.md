@@ -69,4 +69,4 @@ I, Eugene, bishop of the Catholic Church, defining thus, have subscribed.
 
 ---
 
-*See also: [Sources & Bibliography](../sources/) · [Councils and errors](../study/councils/) · [*Exultate Deo*](exultate-deo/) · [*Moyses vir*](moyses-vir/) · [*Cantate Domino*](cantate-domino/)*
+*See also: [Sources & Bibliography](../sources.md) · [Councils and errors](../study/councils.md) · [*Exultate Deo*](exultate-deo.md) · [*Moyses vir*](moyses-vir.md) · [*Cantate Domino*](cantate-domino.md)*

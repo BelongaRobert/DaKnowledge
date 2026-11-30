@@ -88,4 +88,4 @@ This traditional devotion combines the Hail Mary with reflection on the Incarnat
 
 ---
 
-*See also: [Mariology](../mariology/) | [Mother of God](../mariology/theotokos/) | [Prayer](index/)*
+*See also: [Mariology](../mariology/index.md) | [Mother of God](../mariology/theotokos.md) | [Prayer](index.md)*

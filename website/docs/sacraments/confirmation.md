@@ -121,6 +121,6 @@ Together, Baptism and Confirmation form the **sacraments of Christian initiation
 
 ---
 
-*See also: [Baptism](baptism/) | [Eucharist](eucharist/) | [Sacraments Overview](index/)*
+*See also: [Baptism](baptism.md) | [Eucharist](eucharist.md) | [Sacraments Overview](index.md)*
 
 --8<-- "includes/study-prompts.md"

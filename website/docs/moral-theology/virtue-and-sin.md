@@ -39,14 +39,14 @@ Charity is the form of the virtues. Without it, the rest is a body without a sou
 
 Prudence, justice, fortitude, and temperance order the human powers. They are named in Wisdom 8:7 and taken up by the Fathers and St. Thomas. Grace does not abolish them. It heals and elevates them.
 
-The gifts of the Spirit, treated under [Pneumatology](../pneumatology/spiritual-gifts/), make the soul ready to be moved by God beyond the ordinary measure of the virtues.
+The gifts of the Spirit, treated under [Pneumatology](../pneumatology/spiritual-gifts.md), make the soul ready to be moved by God beyond the ordinary measure of the virtues.
 
 ---
 
 ## Sin
 
 ### Original and actual
-[Original sin](../soteriology/) is the inherited wound. Actual sin is our own. Actual sin is **mortal** when the matter is grave, the knowledge sufficient, and the consent deliberate. It destroys charity in the heart. **Venial** sin wounds charity without destroying it.
+[Original sin](../soteriology/index.md) is the inherited wound. Actual sin is our own. Actual sin is **mortal** when the matter is grave, the knowledge sufficient, and the consent deliberate. It destroys charity in the heart. **Venial** sin wounds charity without destroying it.
 
 > *"There is sin which is mortal... All wrongdoing is sin, but there is sin which is not mortal."*  
 > — 1 John 5:16-17
@@ -58,7 +58,7 @@ Pride, avarice, envy, wrath, lust, gluttony, and sloth are called capital becaus
 
 ## Conversion
 
-The sacrament of [Reconciliation](../sacraments/reconciliation/) is the ordinary way back from mortal sin. Contrition, confession, and satisfaction are not a human tax. They are the shape of a wound being closed by Christ.
+The sacrament of [Reconciliation](../sacraments/reconciliation.md) is the ordinary way back from mortal sin. Contrition, confession, and satisfaction are not a human tax. They are the shape of a wound being closed by Christ.
 
 Virtue grows by repeated acts under grace, and by the Eucharist, which is food for the road, not a prize for the finished.
 
@@ -69,6 +69,6 @@ Virtue grows by repeated acts under grace, and by the Eucharist, which is food f
 
 ---
 
-*See also: [Law and Conscience](law-and-conscience/) | [Sanctification](../soteriology/sanctification/) | [Reconciliation](../sacraments/reconciliation/)*
+*See also: [Law and Conscience](law-and-conscience.md) | [Sanctification](../soteriology/sanctification.md) | [Reconciliation](../sacraments/reconciliation.md)*
 
 --8<-- "includes/study-prompts.md"

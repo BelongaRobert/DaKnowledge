@@ -74,4 +74,4 @@ St. Basil the Great wrote: *"The doxology teaches us the faith of the Church in 
 
 ---
 
-**[← Back to Prayer](../index/)**
+**[← Back to Prayer](../index.md)**

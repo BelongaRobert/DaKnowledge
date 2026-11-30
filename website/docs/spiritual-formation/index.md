@@ -22,9 +22,9 @@ Spiritual formation is the ordinary work of becoming a disciple: prayer, doctrin
 
 - Doctrine without formation becomes curiosity.
 - Formation without doctrine becomes mood.
-- The [sacraments](../sacraments/) are the ordinary means.
-- [Prayer](../prayer/) is the breath.
-- [Moral theology](../moral-theology/) is the shape of the day.
+- The [sacraments](../sacraments/index.md) are the ordinary means.
+- [Prayer](../prayer/index.md) is the breath.
+- [Moral theology](../moral-theology/index.md) is the shape of the day.
 
 ---
 
@@ -32,18 +32,18 @@ Spiritual formation is the ordinary work of becoming a disciple: prayer, doctrin
 
 | Entry | Description |
 |-------|-------------|
-| [A light rule of life](rule-of-life/) | Sunday Mass, a daily Our Father, one page a week |
-| [Lectio divina](lectio/) | Four movements, one verse, ten minutes |
-| [Discussion sheet](discussion/) | Four questions in English and Spanish for a parish group |
-| [Discipleship Reflection](discipleship-reflection/) | A parish formation exercise (March 28, 2026) |
+| [A light rule of life](rule-of-life.md) | Sunday Mass, a daily Our Father, one page a week |
+| [Lectio divina](lectio.md) | Four movements, one verse, ten minutes |
+| [Discussion sheet](discussion.md) | Four questions in English and Spanish for a parish group |
+| [Discipleship Reflection](discipleship-reflection.md) | A parish formation exercise (March 28, 2026) |
 
 This section will grow as more personal and parish notes are published. The dated original of the first reflection is kept in the repository under `content/spiritual-formation/`.
 
 ---
 
 !!! tip "A rule of life"
-    If you are building a simple rule from this site, begin with the [Lord's Prayer](../prayer/lord's-prayer/), Sunday Eucharist, and one page of doctrine a week, starting from [Theology Proper](../theology-proper/).
+    If you are building a simple rule from this site, begin with the [Lord's Prayer](../prayer/lord's-prayer.md), Sunday Eucharist, and one page of doctrine a week, starting from [Theology Proper](../theology-proper/index.md).
 
 ---
 
-*See also: [Prayer](../prayer/) | [Sanctification](../soteriology/sanctification/) | [Moral Theology](../moral-theology/)*
+*See also: [Prayer](../prayer/index.md) | [Sanctification](../soteriology/sanctification.md) | [Moral Theology](../moral-theology/index.md)*

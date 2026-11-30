@@ -24,10 +24,10 @@ Catholic faith does not set Scripture against Tradition. Both flow from the same
 
 | Topic | Description |
 |-------|-------------|
-| [Biblical Inspiration](inspiration/) | God-breathed authorship without mechanical dictation |
-| [Biblical Canon](canon/) | The 73 books of the Catholic Bible, including the deuterocanonicals |
-| [Biblical Interpretation](interpretation/) | Hermeneutics in the Church: four senses and lectio divina |
-| [Scripture Index](citation-index/) | Verses cited across the published site |
+| [Biblical Inspiration](inspiration.md) | God-breathed authorship without mechanical dictation |
+| [Biblical Canon](canon.md) | The 73 books of the Catholic Bible, including the deuterocanonicals |
+| [Biblical Interpretation](interpretation.md) | Hermeneutics in the Church: four senses and lectio divina |
+| [Scripture Index](citation-index.md) | Verses cited across the published site |
 
 ---
 
@@ -44,7 +44,7 @@ Private reading is good. Private reading *apart from the Church* is how texts be
 
 ## In the life of the Church
 
-Scripture is proclaimed at Mass, prayed in the Liturgy of the Hours, and received in lectio divina. For the prayers that grow out of that reading, see [Prayer](../prayer/). For how the Word became flesh, see [Christology](../christology/).
+Scripture is proclaimed at Mass, prayed in the Liturgy of the Hours, and received in lectio divina. For the prayers that grow out of that reading, see [Prayer](../prayer/index.md). For how the Word became flesh, see [Christology](../christology/index.md).
 
 ---
 
@@ -53,6 +53,6 @@ Scripture is proclaimed at Mass, prayed in the Liturgy of the Hours, and receive
 
 ---
 
-*See also: [Inspiration](inspiration/) | [Canon](canon/) | [Interpretation](interpretation/) | [Scripture Index](citation-index/) | [Prayer](../prayer/)*
+*See also: [Inspiration](inspiration.md) | [Canon](canon.md) | [Interpretation](interpretation.md) | [Scripture Index](citation-index.md) | [Prayer](../prayer/index.md)*
 
 --8<-- "includes/study-prompts.md"

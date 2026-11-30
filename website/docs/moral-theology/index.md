@@ -39,14 +39,14 @@ Catholic moral teaching holds together:
 
 | Topic | Description |
 |-------|-------------|
-| [Law and Conscience](law-and-conscience/) | Eternal law, natural law, revealed law, and the judgment of conscience |
-| [Virtue and Sin](virtue-and-sin/) | Theological and cardinal virtues; mortal and venial sin |
+| [Law and Conscience](law-and-conscience.md) | Eternal law, natural law, revealed law, and the judgment of conscience |
+| [Virtue and Sin](virtue-and-sin.md) | Theological and cardinal virtues; mortal and venial sin |
 
 ---
 
 ## Grace and works
 
-The moral life does not earn the beginning of justification. It is the fruit of grace already given. Faith without works is dead (James 2:26). Works without grace are not the Gospel. See [Justification](../soteriology/justification/) and [Sanctification](../soteriology/sanctification/).
+The moral life does not earn the beginning of justification. It is the fruit of grace already given. Faith without works is dead (James 2:26). Works without grace are not the Gospel. See [Justification](../soteriology/justification.md) and [Sanctification](../soteriology/sanctification.md).
 
 > *"We are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them."*  
 > — Ephesians 2:10
@@ -58,6 +58,6 @@ The moral life does not earn the beginning of justification. It is the fruit of 
 
 ---
 
-*See also: [Soteriology](../soteriology/) | [The Sacraments](../sacraments/) | [Personal Prayer](../prayer/personal-prayer/)*
+*See also: [Soteriology](../soteriology/index.md) | [The Sacraments](../sacraments/index.md) | [Personal Prayer](../prayer/personal-prayer.md)*
 
 --8<-- "includes/study-prompts.md"

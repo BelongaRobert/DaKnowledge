@@ -8,7 +8,7 @@ tags:
 
 # Discussion sheet
 
-For a parish group. One page from the [parish track](../study/tracks/#parish). Twenty minutes. English and Spanish are the same four questions.
+For a parish group. One page from the [parish track](../study/tracks.md#parish). Twenty minutes. English and Spanish are the same four questions.
 
 The leader has read the page. The group has not been asked to read the whole site.
 
@@ -21,7 +21,7 @@ The leader has read the page. The group has not been asked to read the whole sit
 3. Where do we get this wrong in ordinary talk?
 4. What is one act of prayer or charity this week that would match the page?
 
-Close with the [Our Father](../prayer/lord's-prayer/) or the [Hail Mary](../prayer/hail-mary/).
+Close with the [Our Father](../prayer/lord's-prayer.md) or the [Hail Mary](../prayer/hail-mary.md).
 
 ---
 
@@ -32,8 +32,8 @@ Close with the [Our Father](../prayer/lord's-prayer/) or the [Hail Mary](../pray
 3. ¿Dónde solemos equivocarnos al hablar de esto?
 4. ¿Qué acto de oración o de caridad, esta semana, correspondería a la página?
 
-Cierren con el [Padre Nuestro](../prayer/lord's-prayer/) o el [Ave María](../prayer/hail-mary/).
+Cierren con el [Padre Nuestro](../prayer/lord's-prayer.md) o el [Ave María](../prayer/hail-mary.md).
 
 ---
 
-*See also: [Parish track](../study/tracks/#parish) | [Discipleship Reflection](discipleship-reflection/)*
+*See also: [Parish track](../study/tracks.md#parish) | [Discipleship Reflection](discipleship-reflection.md)*

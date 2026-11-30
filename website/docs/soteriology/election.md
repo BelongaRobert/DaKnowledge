@@ -124,6 +124,6 @@ We do not know with absolute certainty who is elect and who is not: only God see
 
 ---
 
-*See also: [Justification](justification/) | [Sanctification](sanctification/) | [The Trinity](../trinity/)*
+*See also: [Justification](justification.md) | [Sanctification](sanctification.md) | [The Trinity](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.md"
