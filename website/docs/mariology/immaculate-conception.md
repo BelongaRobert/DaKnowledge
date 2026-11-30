@@ -39,13 +39,13 @@ The grace is **preventive**, not earned. Mary is redeemed more perfectly, not le
 
 A Christ who assumes flesh from a nature still under the reign of sin is not unthinkable to God. The Immaculate Conception is not a necessity imposed on God. It is a fittingness the Church has been given to see: the Ark is prepared for the Word.
 
-It also guards the truth of [original sin](../soteriology/). If Mary is preserved, then original sin is real enough to need preservation.
+It also guards the truth of [original sin](../soteriology/index.md). If Mary is preserved, then original sin is real enough to need preservation.
 
 ---
 
 ## The dogma and the Christian life
 
-This teaching is not a remote privilege. It shows what grace can do. Holiness is possible because God acts first. The [Hail Mary](../prayer/hail-mary/) keeps the dogma in the mouth of the poor: "full of grace."
+This teaching is not a remote privilege. It shows what grace can do. Holiness is possible because God acts first. The [Hail Mary](../prayer/hail-mary.md) keeps the dogma in the mouth of the poor: "full of grace."
 
 ---
 
@@ -54,6 +54,6 @@ This teaching is not a remote privilege. It shows what grace can do. Holiness is
 
 ---
 
-*See also: [Assumption](assumption/) | [Mother of God](theotokos/) | [Election](../soteriology/election/)*
+*See also: [Assumption](assumption.md) | [Mother of God](theotokos.md) | [Election](../soteriology/election.md)*
 
 --8<-- "includes/study-prompts.md"

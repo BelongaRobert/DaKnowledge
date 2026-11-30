@@ -107,6 +107,6 @@ Because Christ is truly present in the consecrated Host, the Church practices **
 
 ---
 
-*See also: [Baptism](baptism/) | [Confirmation](confirmation/) | [Sacraments Overview](index/)*
+*See also: [Baptism](baptism.md) | [Confirmation](confirmation.md) | [Sacraments Overview](index.md)*
 
 --8<-- "includes/study-prompts.md"

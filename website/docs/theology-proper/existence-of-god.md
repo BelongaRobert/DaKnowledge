@@ -50,7 +50,7 @@ These ways do not replace Scripture. They clear the ground so that "I AM WHO I A
 
 ## What Reason Cannot Do
 
-Reason can know that God is, that He is one, and that He is the source of all that is. It cannot, by itself, know the Trinity, the Incarnation, or the life of grace. Those are revealed. The existence of God is the threshold; [the Trinity](../trinity/) is the house.
+Reason can know that God is, that He is one, and that He is the source of all that is. It cannot, by itself, know the Trinity, the Incarnation, or the life of grace. Those are revealed. The existence of God is the threshold; [the Trinity](../trinity/index.md) is the house.
 
 The Church also rejects two opposite errors: **fideism**, which treats reason as useless, and **rationalism**, which treats mystery as an embarrassment.
 
@@ -58,7 +58,7 @@ The Church also rejects two opposite errors: **fideism**, which treats reason as
 
 ## The Name and the Question
 
-To ask whether God exists is already to stand before the question of being. Creatures have existence. God *is* existence. That is why the attributes treated in [Attributes of God](attributes-of-god/) are not ornaments added to a deity we first invent. They name the One whose essence is to be.
+To ask whether God exists is already to stand before the question of being. Creatures have existence. God *is* existence. That is why the attributes treated in [Attributes of God](attributes-of-god.md) are not ornaments added to a deity we first invent. They name the One whose essence is to be.
 
 > *"God said to Moses, 'I AM WHO I AM.'"*  
 > — Exodus 3:14
@@ -70,6 +70,6 @@ To ask whether God exists is already to stand before the question of being. Crea
 
 ---
 
-*See also: [Attributes of God](attributes-of-god/) | [Names of God](names-of-god/) | [The Trinity](../trinity/)*
+*See also: [Attributes of God](attributes-of-god.md) | [Names of God](names-of-god.md) | [The Trinity](../trinity/index.md)*
 
 --8<-- "includes/study-prompts.md"

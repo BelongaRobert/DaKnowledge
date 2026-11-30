@@ -27,7 +27,7 @@ The Church does not define whether Mary died. She defines the end: Mary is not a
 
 Christ is the firstfruits (1 Corinthians 15:20). Mary is the first of the Church to share His risen life in the full integrity of the human person. The Assumption is not Mary escaping the Gospel. It is the Gospel arriving early in the woman who said yes.
 
-This is why the dogma belongs next to [Eschatology](../eschatology/). What she is, the Church hopes to be: body and soul, with God.
+This is why the dogma belongs next to [Eschatology](../eschatology/index.md). What she is, the Church hopes to be: body and soul, with God.
 
 > *"When Christ who is our life appears, then you also will appear with him in glory."*  
 > — Colossians 3:4
@@ -53,6 +53,6 @@ Crowned in heaven, she remains a creature. Queenship in the Church's language is
 
 ---
 
-*See also: [Immaculate Conception](immaculate-conception/) | [Last Things](../eschatology/last-things/) | [Work of Christ](../christology/work-of-christ/)*
+*See also: [Immaculate Conception](immaculate-conception.md) | [Last Things](../eschatology/last-things.md) | [Work of Christ](../christology/work-of-christ.md)*
 
 --8<-- "includes/study-prompts.md"

@@ -62,10 +62,10 @@ Yet salvation is not merely a legal declaration. It is a **transformation**: we 
 
 | Doctrine | Meaning |
 |----------|---------|
-| [Justification](justification/) | Being made righteous before God: the beginning of salvation |
-| [Sanctification](sanctification/) | Being made holy: the ongoing work of grace in the soul |
-| [Atonement](atonement/) | Christ's sacrifice as the satisfaction for sin |
-| [Election](election/) | God's predestining love, chosen in Christ before creation |
+| [Justification](justification.md) | Being made righteous before God: the beginning of salvation |
+| [Sanctification](sanctification.md) | Being made holy: the ongoing work of grace in the soul |
+| [Atonement](atonement.md) | Christ's sacrifice as the satisfaction for sin |
+| [Election](election.md) | God's predestining love, chosen in Christ before creation |
 
 ---
 
@@ -102,6 +102,6 @@ The works done in grace are themselves meritorious: not by our own power but by 
 
 ---
 
-*See also: [Christology](../christology/) | [The Trinity](../trinity/) | [Pneumatology](../pneumatology/)*
+*See also: [Christology](../christology/index.md) | [The Trinity](../trinity/index.md) | [Pneumatology](../pneumatology/index.md)*
 
 --8<-- "includes/study-prompts.md"

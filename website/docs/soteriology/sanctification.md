@@ -142,6 +142,6 @@ This call to perfection is not a crushing demand but a promise: the God who comm
 
 ---
 
-*See also: [Justification](justification/) | [Atonement](atonement/) | [The Work of the Spirit](../pneumatology/work-of-the-spirit/)*
+*See also: [Justification](justification.md) | [Atonement](atonement.md) | [The Work of the Spirit](../pneumatology/work-of-the-spirit.md)*
 
 --8<-- "includes/study-prompts.md"

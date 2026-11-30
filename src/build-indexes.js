@@ -24,17 +24,17 @@ function isBiblical(ref) {
 }
 
 function siteLink(path) {
+  // Emit markdown file links so MkDocs rewrites them for directory URLs.
+  // citation-index.md lives in website/docs/scripture/.
   const withoutPrefix = path.startsWith('site/') ? path.slice(5) : path;
-  const noExt = withoutPrefix.replace(/\.md$/, '').replace(/\\/g, '/');
-  if (noExt === 'index') return '../';
-  if (noExt.startsWith('scripture/')) {
-    const rest = noExt.slice('scripture/'.length);
-    return rest === 'index' ? 'index/' : `${rest}/`;
+  const normalized = withoutPrefix.replace(/\\/g, '/');
+  const withMd = normalized.endsWith('.md') ? normalized : `${normalized}.md`;
+  if (withMd === 'index.md') return '../index.md';
+  if (withMd.startsWith('scripture/')) {
+    const rest = withMd.slice('scripture/'.length);
+    return rest === 'index.md' ? 'index.md' : rest;
   }
-  if (noExt.endsWith('/index')) {
-    return `../${noExt.slice(0, -6)}/`;
-  }
-  return `../${noExt}/`;
+  return `../${withMd}`;
 }
 
 function displayTitle(doc) {
@@ -53,6 +53,8 @@ async function buildIndexes(repoRoot = process.cwd()) {
   for (const [path, doc] of dk.documents) {
     if (!path.startsWith('site/')) continue;
     if (path.includes('citation-index.md')) continue;
+    // English index only — Spanish pages are handled separately later.
+    if (path.includes('.es.md')) continue;
     for (const ref of doc.scripture || []) {
       if (!isBiblical(ref)) continue;
       if (!byRef.has(ref)) byRef.set(ref, []);
@@ -89,7 +91,7 @@ async function buildIndexes(repoRoot = process.cwd()) {
   }
 
   lines.push('');
-  lines.push('*See also: [Scripture](index/) | [Biblical Canon](canon/) | [Interpretation](interpretation/)*');
+  lines.push('*See also: [Scripture](index.md) | [Biblical Canon](canon.md) | [Interpretation](interpretation.md)*');
   lines.push('');
 
   const target = join(repoRoot, 'website', 'docs', 'scripture', 'citation-index.md');

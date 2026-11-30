@@ -115,6 +115,6 @@ Marriage is not merely a human arrangement but a **divine calling**. The spouses
 
 ---
 
-*See also: [Sacraments Overview](index/) | [Holy Orders](holy-orders/) | [Ecclesiology: Nature of the Church](../ecclesiology/nature-of-the-church/)*
+*See also: [Sacraments Overview](index.md) | [Holy Orders](holy-orders.md) | [Ecclesiology: Nature of the Church](../ecclesiology/nature-of-the-church.md)*
 
 --8<-- "includes/study-prompts.md"

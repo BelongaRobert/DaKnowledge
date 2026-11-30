@@ -89,4 +89,4 @@ Given at Florence, 4 September 1439, in the ninth year of our pontificate. (The 
 
 ---
 
-*See also: [Sources & Bibliography](../sources/) · [Councils and errors](../study/councils/) · [*Laetentur caeli*](laetentur-caeli/) · [*Exultate Deo*](exultate-deo/) · [*Cantate Domino*](cantate-domino/)*
+*See also: [Sources & Bibliography](../sources.md) · [Councils and errors](../study/councils.md) · [*Laetentur caeli*](laetentur-caeli.md) · [*Exultate Deo*](exultate-deo.md) · [*Cantate Domino*](cantate-domino.md)*

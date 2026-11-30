@@ -28,7 +28,7 @@ Elizabeth calls Mary "the mother of my Lord." The Council of Ephesus (431) defin
 
 Mary is not the mother of the divine nature. She is the mother of the **person** who is God. Mothers bear persons, not natures in the abstract. Because the person she bore is the Son, she is rightly called Mother of God.
 
-This is the same mystery as the [Hypostatic Union](../christology/hypostatic-union/). Nestorius wanted to protect God by calling Mary only *Christotokos*, mother of Christ. The Church answered that a Christ who is not God in Mary's womb is not the Christ of the Gospel.
+This is the same mystery as the [Hypostatic Union](../christology/hypostatic-union.md). Nestorius wanted to protect God by calling Mary only *Christotokos*, mother of Christ. The Church answered that a Christ who is not God in Mary's womb is not the Christ of the Gospel.
 
 > *"The Word became flesh and dwelt among us."*  
 > — John 1:14
@@ -57,6 +57,6 @@ This motherhood is intercession, not replacement. There is one mediator (1 Timot
 
 ---
 
-*See also: [Immaculate Conception](immaculate-conception/) | [Person of Christ](../christology/person-of-christ/) | [Hail Mary](../prayer/hail-mary/)*
+*See also: [Immaculate Conception](immaculate-conception.md) | [Person of Christ](../christology/person-of-christ.md) | [Hail Mary](../prayer/hail-mary.md)*
 
 --8<-- "includes/study-prompts.md"

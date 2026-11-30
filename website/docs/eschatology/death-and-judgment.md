@@ -35,7 +35,7 @@ The **general judgment** at the coming of Christ will not reverse the particular
 
 ## The Christian meaning of dying
 
-Baptism has already joined us to the death of Christ (Romans 6:3-4). The [Anointing of the Sick](../sacraments/anointing/) and Viaticum prepare the dying to make that union explicit. To die "in the Lord" is to let the last act be an act of faith, hope, and charity.
+Baptism has already joined us to the death of Christ (Romans 6:3-4). The [Anointing of the Sick](../sacraments/anointing.md) and Viaticum prepare the dying to make that union explicit. To die "in the Lord" is to let the last act be an act of faith, hope, and charity.
 
 The Hail Mary asks for help "now and at the hour of our death" because the last hour is still an hour of freedom and of need.
 
@@ -43,7 +43,7 @@ The Hail Mary asks for help "now and at the hour of our death" because the last 
 
 ## Remembering the dead
 
-The Church prays for the dead. That prayer only makes sense if the story is not over at the grave, and if some of the dead can still be helped. See [Heaven, Hell, and Purgatory](last-things/).
+The Church prays for the dead. That prayer only makes sense if the story is not over at the grave, and if some of the dead can still be helped. See [Heaven, Hell, and Purgatory](last-things.md).
 
 ---
 
@@ -52,6 +52,6 @@ The Church prays for the dead. That prayer only makes sense if the story is not 
 
 ---
 
-*See also: [Last Things](last-things/) | [Anointing of the Sick](../sacraments/anointing/) | [Atonement](../soteriology/atonement/)*
+*See also: [Last Things](last-things.md) | [Anointing of the Sick](../sacraments/anointing.md) | [Atonement](../soteriology/atonement.md)*
 
 --8<-- "includes/study-prompts.md"

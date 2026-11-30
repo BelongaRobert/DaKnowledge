@@ -26,7 +26,7 @@ Mariology is the Church's teaching about the Blessed Virgin Mary. It is not a si
 
 DaKnowledge is organized around the Triune God. Mary is the first to receive that God in the flesh. She is Theotokos, Mother of God, because the one she conceived is the eternal Son. She is not a fourth person of the Trinity. She is the creature in whom the Incarnation becomes visible.
 
-The Church venerates her (*hyperdulia*). She does not worship her. Worship (*latria*) belongs to God alone. The [Hail Mary](../prayer/hail-mary/) is a prayer of praise and petition, not a transfer of divinity.
+The Church venerates her (*hyperdulia*). She does not worship her. Worship (*latria*) belongs to God alone. The [Hail Mary](../prayer/hail-mary.md) is a prayer of praise and petition, not a transfer of divinity.
 
 ---
 
@@ -34,9 +34,9 @@ The Church venerates her (*hyperdulia*). She does not worship her. Worship (*lat
 
 | Topic | Description |
 |-------|-------------|
-| [Mother of God](theotokos/) | Theotokos: Ephesus (431) and the person of Christ |
-| [Immaculate Conception](immaculate-conception/) | Preserved from original sin from the first moment of her conception |
-| [Assumption](assumption/) | Taken body and soul into heavenly glory |
+| [Mother of God](theotokos.md) | Theotokos: Ephesus (431) and the person of Christ |
+| [Immaculate Conception](immaculate-conception.md) | Preserved from original sin from the first moment of her conception |
+| [Assumption](assumption.md) | Taken body and soul into heavenly glory |
 
 ---
 
@@ -54,6 +54,6 @@ She is daughter of Zion, the new Eve, and the first disciple. Her *fiat* ("let i
 
 ---
 
-*See also: [Christology](../christology/) | [Hail Mary](../prayer/hail-mary/) | [The Holy Spirit](../trinity/the-holy-spirit/)*
+*See also: [Christology](../christology/index.md) | [Hail Mary](../prayer/hail-mary.md) | [The Holy Spirit](../trinity/the-holy-spirit.md)*
 
 --8<-- "includes/study-prompts.md"

@@ -69,7 +69,7 @@ Wisdom, understanding, counsel, fortitude, knowledge, piety, and fear of the Lor
 
 These gifts are not natural talents but supernatural endowments that perfect the virtues and enable us to respond to God's grace.
 
-For more on the gifts, see [Pneumatology: Spiritual Gifts](../pneumatology/spiritual-gifts/).
+For more on the gifts, see [Pneumatology: Spiritual Gifts](../pneumatology/spiritual-gifts.md).
 
 ---
 
@@ -88,6 +88,6 @@ The Spirit preserves the Church in truth, guides her magisterium, sanctifies her
 
 ---
 
-*See also: [God the Father](the-father/) | [God the Son](the-son/) | [Pneumatology](../pneumatology/)*
+*See also: [God the Father](the-father.md) | [God the Son](the-son.md) | [Pneumatology](../pneumatology/index.md)*
 
 --8<-- "includes/study-prompts.md"
