@@ -175,6 +175,7 @@ exclude_docs: |
   includes/**
   study/developers.md
   study/developers.es.md
+  study/agents-reference.md
 nav:
   - Home: index.md
   - Study:
@@ -183,7 +184,6 @@ nav:
     - Glossary: study/glossary.md
     - Councils and errors: study/councils.md
     - Find a page: study/find.md
-    - Agent reference (keywords): study/agents-reference.md
   - Sources:
     - Bibliography: sources.md
     - Cantate Domino (study EN): sources/cantate-domino.md
