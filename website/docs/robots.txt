@@ -1,11 +1,7 @@
 User-agent: *
 Allow: /
 
-# Agent discovery
 # LLM index: https://belongarobert.github.io/DaKnowledge/llms.txt
 # Full reference: https://belongarobert.github.io/DaKnowledge/llms-full.txt
-# x402 API catalog: https://daknowledge-x402.onrender.com/.well-known/x402.json
-# Agent card: https://daknowledge-x402.onrender.com/.well-known/agent.json
-# Agent routing: https://belongarobert.github.io/DaKnowledge/llms.txt
 
 Sitemap: https://belongarobert.github.io/DaKnowledge/sitemap.xml
