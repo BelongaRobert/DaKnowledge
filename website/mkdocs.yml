@@ -1,5 +1,5 @@
 site_name: DaKnowledge
-site_description: Catholic biblical theology knowledge base — free for humans, x402 agent API for cited doctrine, Scripture, and Catechism retrieval.
+site_description: Catholic biblical theology knowledge base — Scripture, Tradition, and the Triune God.
 site_url: https://belongarobert.github.io/DaKnowledge/
 repo_url: https://github.com/BelongaRobert/DaKnowledge
 repo_name: DaKnowledge
@@ -163,8 +163,6 @@ plugins:
             quote: cita
 extra_css:
   - stylesheets/extra.css
-extra_javascript:
-  - javascripts/analytics.js
 extra:
   generator: false
   # Optional: set goatcounter to your site code (e.g. daknowledge) for a public dashboard.
@@ -173,9 +171,6 @@ extra:
 
 exclude_docs: |
   includes/**
-  study/developers.md
-  study/developers.es.md
-  study/agents-reference.md
 nav:
   - Home: index.md
   - Study:
