@@ -1,18 +1,18 @@
-# DaKnowledge weekly analytics — 2026-W49
+# DaKnowledge weekly analytics — 2026-W50
 
-Generated: **2026-12-01T03:30:44.082Z** (UTC)
+Generated: **2026-12-08T02:45:24.342Z** (UTC)
 
 ## Uptime
 
 | Check | Status | Latency |
 |-------|--------|---------|
-| Human site | ✅ HTTP 200 | 137 ms |
-| API /health | ✅ HTTP 200 | 27240 ms |
-| API /metrics | ✅ HTTP 200 | 38 ms |
+| Human site | ✅ HTTP 200 | 124 ms |
+| API /health | ✅ HTTP 200 | 27294 ms |
+| API /metrics | ✅ HTTP 200 | 34 ms |
 
 ## Discovery
 
-Score: **8/8** · CDP Bazaar: **not listed** (0 hits)
+Score: **7/8** · CDP Bazaar: **not listed** (0 hits)
 
 ## Traffic (first-party, since last API cold start)
 
@@ -30,6 +30,7 @@ _Views unavailable (HTTP 403)_
 
 ## Notes
 
+- Discovery incomplete: 1 check(s) failed.
 - Not listed on CDP Bazaar yet — seed with one settled paid call (see api/MARKETING.md).
 - No first-party pageviews yet in this API process (beacon ships with the next Pages deploy).
 
