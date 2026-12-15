@@ -1,14 +1,14 @@
-# DaKnowledge weekly analytics — 2026-W50
+# DaKnowledge weekly analytics — 2026-W51
 
-Generated: **2026-12-08T02:45:24.342Z** (UTC)
+Generated: **2026-12-15T10:30:58.279Z** (UTC)
 
 ## Uptime
 
 | Check | Status | Latency |
 |-------|--------|---------|
-| Human site | ✅ HTTP 200 | 124 ms |
-| API /health | ✅ HTTP 200 | 27294 ms |
-| API /metrics | ✅ HTTP 200 | 34 ms |
+| Human site | ✅ HTTP 200 | 210 ms |
+| API /health | ✅ HTTP 200 | 22422 ms |
+| API /metrics | ✅ HTTP 200 | 221 ms |
 
 ## Discovery
 
