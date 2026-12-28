@@ -1,16 +1,16 @@
 {
-  "week": "2026-W52",
-  "generatedAt": "2026-12-21T21:25:08.469Z",
+  "week": "2026-W53",
+  "generatedAt": "2026-12-28T23:10:10.234Z",
   "site": {
     "ok": true,
     "status": 200,
-    "ms": 142
+    "ms": 145
   },
   "api": {
     "health": {
       "ok": true,
       "status": 200,
-      "ms": 22218,
+      "ms": 22284,
       "body": {
         "ok": true,
         "site": "free",
@@ -23,12 +23,12 @@
     "metrics": {
       "ok": true,
       "status": 200,
-      "ms": 48,
+      "ms": 35,
       "body": {
         "ok": true,
         "service": "DaKnowledge analytics",
-        "startedAt": "2026-12-21T21:25:18.240Z",
-        "generatedAt": "2026-12-21T21:25:30.864Z",
+        "startedAt": "2026-12-28T23:10:19.497Z",
+        "generatedAt": "2026-12-28T23:10:32.689Z",
         "note": "In-process counters reset on Render cold starts. Weekly GitHub Action snapshots persist history under data/analytics/.",
         "lifetime": {
           "pageviews": 0,
@@ -44,7 +44,7 @@
           "settled": 0
         },
         "today": {
-          "day": "2026-12-21",
+          "day": "2026-12-28",
           "pageviews": 0,
           "apiHits": 0,
           "demos": 0,
@@ -60,8 +60,8 @@
     "detail": {
       "ok": true,
       "service": "DaKnowledge analytics",
-      "startedAt": "2026-12-21T21:25:18.240Z",
-      "generatedAt": "2026-12-21T21:25:30.894Z",
+      "startedAt": "2026-12-28T23:10:19.497Z",
+      "generatedAt": "2026-12-28T23:10:32.742Z",
       "note": "In-process counters reset on Render cold starts. Weekly GitHub Action snapshots persist history under data/analytics/.",
       "lifetime": {
         "pageviews": 0,
@@ -77,7 +77,7 @@
         "settled": 0
       },
       "today": {
-        "day": "2026-12-21",
+        "day": "2026-12-28",
         "pageviews": 0,
         "apiHits": 0,
         "demos": 0,
@@ -99,8 +99,8 @@
     "body": {
       "ok": true,
       "service": "DaKnowledge analytics",
-      "startedAt": "2026-12-21T21:25:18.240Z",
-      "generatedAt": "2026-12-21T21:25:30.864Z",
+      "startedAt": "2026-12-28T23:10:19.497Z",
+      "generatedAt": "2026-12-28T23:10:32.689Z",
       "note": "In-process counters reset on Render cold starts. Weekly GitHub Action snapshots persist history under data/analytics/.",
       "lifetime": {
         "pageviews": 0,
@@ -116,7 +116,7 @@
         "settled": 0
       },
       "today": {
-        "day": "2026-12-21",
+        "day": "2026-12-28",
         "pageviews": 0,
         "apiHits": 0,
         "demos": 0,
@@ -128,7 +128,7 @@
       "topReferrers": [],
       "topApiRoutes": []
     },
-    "ms": 48
+    "ms": 35
   },
   "discovery": {
     "passed": 7,
@@ -138,13 +138,13 @@
         "url": "https://daknowledge-x402.onrender.com/.well-known/x402.json",
         "ok": true,
         "status": 200,
-        "ms": 44
+        "ms": 37
       },
       {
         "url": "https://daknowledge-x402.onrender.com/.well-known/agent.json",
         "ok": true,
         "status": 200,
-        "ms": 28
+        "ms": 36
       },
       {
         "url": "https://daknowledge-x402.onrender.com/openapi.json",
@@ -203,37 +203,37 @@
           }
         },
         "status": 200,
-        "ms": 61
+        "ms": 33
       },
       {
         "url": "https://daknowledge-x402.onrender.com/llms.txt",
         "ok": true,
         "status": 200,
-        "ms": 37
+        "ms": 29
       },
       {
         "url": "https://daknowledge-x402.onrender.com/llms-full.txt",
         "ok": true,
         "status": 200,
-        "ms": 29
+        "ms": 37
       },
       {
         "url": "https://daknowledge-x402.onrender.com/v1/ask?q=trinity&demo=1",
         "ok": true,
         "status": 200,
-        "ms": 835
+        "ms": 1292
       },
       {
         "url": "https://belongarobert.github.io/DaKnowledge/llms.txt",
         "ok": true,
         "status": 200,
-        "ms": 98
+        "ms": 81
       },
       {
         "url": "https://belongarobert.github.io/DaKnowledge/llms-full.txt",
         "ok": false,
         "status": 200,
-        "ms": 38
+        "ms": 35
       }
     ]
   },
